@@ -2,78 +2,78 @@
   "mode": "chain",
   "site": {
     "name": "AiLGNS 链上观测站",
-    "generatedAt": "2026-12-13T19:28:44.412Z",
+    "generatedAt": "2026-12-14T08:44:37.273Z",
     "generator": "ailgns-monitor/collect-chain.mjs",
     "dataSource": "Anubis RPC + 原始链上日志",
     "thirdParty": false
   },
   "chain": {
-    "block": 21563483,
-    "blockTime": "2026-12-13T19:28:44.000Z",
+    "block": 21611225,
+    "blockTime": "2026-12-14T08:44:37.000Z",
     "gasPriceGwei": 12,
     "rpc": "https://rpc.anubispace.org",
-    "explorer": "https://browser.anubispace.org/block/21563483",
+    "explorer": "https://browser.anubispace.org/block/21611225",
     "chainId": 6714
   },
   "protocol": {
     "day": 78,
     "epoch": 12,
     "activePower": 374660192.2219177,
-    "recordedPower": 420263283.47917014,
+    "recordedPower": 422741108.9384389,
     "powerMultiplier": 2.5,
     "dailyPayRatio": 0.2795,
-    "priceDAI": 921.2812961592473,
-    "poolPriceDAI": 918.4956604334295,
-    "poolAiLGNS": 42149.61033089486,
-    "poolDAI": 38714234.17788698,
-    "reserveDAI": 126071047.21454552,
-    "totalSupply": 209997876.23170727,
-    "emissionVault": 161945504.17805663,
+    "priceDAI": 921.9606851132944,
+    "poolPriceDAI": 919.1729902565676,
+    "poolAiLGNS": 42140.15369921575,
+    "poolDAI": 38734091.0855795,
+    "reserveDAI": 126665722.32477002,
+    "totalSupply": 209997873.93614125,
+    "emissionVault": 161944822.47339904,
     "insuranceVault": 11436713.10564365,
-    "queuedPower": 12.5,
-    "depositedToday": 1909366.425849,
+    "queuedPower": 0,
+    "depositedToday": 1805256.837236,
     "depositCap": 1000000,
     "buyOpen": true,
     "buyFee": "2.5%",
     "sellFee": "3.00%",
-    "queueToday": 1909366.425849,
+    "queueToday": 1805256.837236,
     "released": 1146165.3,
     "suppressed": 1795775.8630641648,
     "powerDAI": 374660192.2219177,
-    "powerRecordedDAI": 420263283.47917014
+    "powerRecordedDAI": 422741108.9384389
   },
   "flow": {
-    "scannedToBlock": 21563484,
-    "totalWei": "145263877214564848169149829",
-    "txCount": 172612,
-    "totalDai": 145263877.214564,
+    "scannedToBlock": 21611225,
+    "totalWei": "146255002398272358608403287",
+    "txCount": 174812,
+    "totalDai": 146255002.398272,
     "totalFrom": "2026-09-28 13:00 (UTC+8) 官方算力参与开放",
-    "last24hDai": 1909366.425849,
-    "last24hTx": 3586,
+    "last24hDai": 1805256.837236,
+    "last24hTx": 3811,
     "rows": [
       {
         "name": "协议储备",
         "addr": "0x27Cb55eE75E777fF972B74B6E68782D12Bd4ec46",
         "note": "买算力的钱全部进入这里",
-        "dai": 126071047.21454552
+        "dai": 126683196.36477001
       },
       {
         "name": "AiLGNS/DAI 主池",
         "addr": "0x0a1Cce65d995C6C5100e6F5bA3c388Ef34CEcaf0",
         "note": "主池内的 DAI 储备",
-        "dai": 38713041.46837141
+        "dai": 38728007.99700541
       },
       {
         "name": "涡轮 Turbine",
         "addr": "0xE884A336550a4482Ca6A17A3F93aa30Ed4eD9BaD",
         "note": "激活排放收到的 DAI",
-        "dai": 482392.4721489866
+        "dai": 494894.9049598174
       },
       {
         "name": "手续费归集",
         "addr": "0x7088e192b9b7f41A07bB3f79378e13454D8a80D5",
         "note": "卖出费里的 1%",
-        "dai": 922998.708502196
+        "dai": 944711.0586932384
       },
       {
         "name": "算力账本",
@@ -103,7 +103,7 @@
       "staticAmount": 7875,
       "dynamicAmount": 7875,
       "suppressed": 22497.270579473803,
-      "addresses": 3917
+      "addresses": 31395
     },
     "history": [
       {
@@ -4543,18 +4543,123 @@
     "date": "12月14日",
     "day": 77,
     "fromBlock": 21555307,
-    "toBlock": 21563483,
-    "addresses": 3917,
-    "staticTotal": 88.04857700428514,
+    "toBlock": 21611225,
+    "addresses": 31395,
+    "staticTotal": 695.8767273920743,
     "dynamicTotal": 0,
-    "total": 88.04857700428514,
-    "events": 3922,
+    "total": 695.8767273920743,
+    "events": 31422,
     "all": [
+      {
+        "a": "0x49fd6e9944aee371c5f86ed8fac5a0255e78dd42",
+        "static": 2.583959781176295,
+        "dynamic": 0,
+        "total": 2.583959781176295,
+        "events": 1
+      },
+      {
+        "a": "0x4034756ac79aa43669eb2211e99e0d32c643f0fc",
+        "static": 2.4637164567508054,
+        "dynamic": 0,
+        "total": 2.4637164567508054,
+        "events": 1
+      },
+      {
+        "a": "0xdadcd0f5d759db1d4cef2ccd4946dded37bae0db",
+        "static": 1.6155474373771508,
+        "dynamic": 0,
+        "total": 1.6155474373771508,
+        "events": 1
+      },
+      {
+        "a": "0x147c5b591268ac9744208097eaaa460157df6af3",
+        "static": 1.4486741212796634,
+        "dynamic": 0,
+        "total": 1.4486741212796634,
+        "events": 1
+      },
+      {
+        "a": "0xe90f487c00afc41f1125dd627513fb9054d120f2",
+        "static": 1.40020858215483,
+        "dynamic": 0,
+        "total": 1.40020858215483,
+        "events": 1
+      },
+      {
+        "a": "0x87cf17df8cc70a3a31cdca1e7bb2af5e2cdd29e9",
+        "static": 1.1073404302542411,
+        "dynamic": 0,
+        "total": 1.1073404302542411,
+        "events": 1
+      },
+      {
+        "a": "0x922d01d7b5692f06f507bb293f6d4cb6850d84a1",
+        "static": 1.0280254818170915,
+        "dynamic": 0,
+        "total": 1.0280254818170915,
+        "events": 1
+      },
+      {
+        "a": "0x32462cee7ac19bfb18bf3b1557667ce187dc474e",
+        "static": 0.986187965569062,
+        "dynamic": 0,
+        "total": 0.986187965569062,
+        "events": 1
+      },
+      {
+        "a": "0x958fb4e8ac8610ff3fa206c3c43eeb27e30427d4",
+        "static": 0.9675425737427795,
+        "dynamic": 0,
+        "total": 0.9675425737427795,
+        "events": 1
+      },
+      {
+        "a": "0xcbd7ad4ebc833ec3316959878dc997ceee1b19e9",
+        "static": 0.882079761832354,
+        "dynamic": 0,
+        "total": 0.882079761832354,
+        "events": 1
+      },
+      {
+        "a": "0x26e1d8dc3774dc117c5e1d646cf1e872f93d2b55",
+        "static": 0.8600914093765645,
+        "dynamic": 0,
+        "total": 0.8600914093765645,
+        "events": 1
+      },
+      {
+        "a": "0x74524e3a5961d001fd85921103c0794bee66eb4e",
+        "static": 0.8422875556100856,
+        "dynamic": 0,
+        "total": 0.8422875556100856,
+        "events": 1
+      },
+      {
+        "a": "0x9a1f3ad753357d0d6c69d0a6489187c4fd7dc0ec",
+        "static": 0.8222644823180352,
+        "dynamic": 0,
+        "total": 0.8222644823180352,
+        "events": 1
+      },
       {
         "a": "0x84f6e2d3e446265994127d95f2ed7259196c22f1",
         "static": 0.7925066353073049,
         "dynamic": 0,
         "total": 0.7925066353073049,
+        "events": 1
+      },
+      {
+        "a": "0x9dcdfdfb1f238ca206b66d9b36522c9a94ee8cdc",
+        "static": 0.7914164851835778,
+        "dynamic": 0,
+        "total": 0.7914164851835778,
+        "events": 1
+      },
+      {
+        "a": "0xb108656f76dd6c120576024cc6baa80e74bc3949",
+        "static": 0.7890488988953108,
+        "dynamic": 0,
+        "total": 0.7890488988953108,
         "events": 1
       },
       {
@@ -4565,10 +4670,87 @@
         "events": 1
       },
       {
+        "a": "0x25c3f047be5cdfb6efa103e390aead6d65bd45dc",
+        "static": 0.738395619535484,
+        "dynamic": 0,
+        "total": 0.738395619535484,
+        "events": 1
+      },
+      {
+        "a": "0x351e794edba3bf4e6ba386ae15ce0c1c599275dc",
+        "static": 0.7329136397534629,
+        "dynamic": 0,
+        "total": 0.7329136397534629,
+        "events": 1
+      },
+      {
+        "a": "0x3e282a0b8bdf00874d7295a7955e3717512d06da",
+        "static": 0.7307113546005755,
+        "dynamic": 0,
+        "total": 0.7307113546005755,
+        "events": 1
+      },
+      {
+        "a": "0xa5752f5b816c2f03b8882e006ab32ec050063c44",
+        "static": 0.730242205439803,
+        "dynamic": 0,
+        "total": 0.730242205439803,
+        "events": 1
+      },
+      {
+        "a": "0x5db405fa169980ca474cc06f3bca8dedf05b8f48",
+        "static": 0.7294871535445295,
+        "dynamic": 0,
+        "total": 0.7294871535445295,
+        "events": 1
+      },
+      {
+        "a": "0x1d9ace169b9ee03e2f97f7d9b934a70221450c2f",
+        "static": 0.7156165660038571,
+        "dynamic": 0,
+        "total": 0.7156165660038571,
+        "events": 1
+      },
+      {
+        "a": "0x7b62f3af25ff796d0c6d4f2ca284691c8960bdf0",
+        "static": 0.694949734738033,
+        "dynamic": 0,
+        "total": 0.694949734738033,
+        "events": 1
+      },
+      {
+        "a": "0x9c0380a3f51936371a87e507db784d7ebe2ac6f9",
+        "static": 0.6919524544061295,
+        "dynamic": 0,
+        "total": 0.6919524544061295,
+        "events": 1
+      },
+      {
+        "a": "0x5505d382bf5d705c5d3ec0cbfc17a3dde394b322",
+        "static": 0.6848905220787178,
+        "dynamic": 0,
+        "total": 0.6848905220787178,
+        "events": 1
+      },
+      {
+        "a": "0x77cab99fefe7f7bada26963f3c8e7ff66545c2b7",
+        "static": 0.6839953836400977,
+        "dynamic": 0,
+        "total": 0.6839953836400977,
+        "events": 1
+      },
+      {
         "a": "0xd9a06f685b8caa74502b4e9bdd41c317e3fe8e56",
         "static": 0.6611651248269748,
         "dynamic": 0,
         "total": 0.6611651248269748,
+        "events": 1
+      },
+      {
+        "a": "0xe7d8ff24cd43eb6b516f9566e4d64586dca1bc26",
+        "static": 0.6401592857821564,
+        "dynamic": 0,
+        "total": 0.6401592857821564,
         "events": 1
       },
       {
@@ -4579,10 +4761,171 @@
         "events": 1
       },
       {
+        "a": "0x28c5ddb3798c1394a6fecfdc7c93e303e7e07e30",
+        "static": 0.6236419347862321,
+        "dynamic": 0,
+        "total": 0.6236419347862321,
+        "events": 1
+      },
+      {
+        "a": "0x5d85938b9f6295b4f8c4a8adba259b41f9a1f3d5",
+        "static": 0.6216945827394065,
+        "dynamic": 0,
+        "total": 0.6216945827394065,
+        "events": 1
+      },
+      {
+        "a": "0x2e4d4527b4512d5d8491c80bbc8e864ab60e461b",
+        "static": 0.620019992207609,
+        "dynamic": 0,
+        "total": 0.620019992207609,
+        "events": 1
+      },
+      {
+        "a": "0x256122807376a43af7ea551de8be84dfc4e99ad5",
+        "static": 0.6170799151465994,
+        "dynamic": 0,
+        "total": 0.6170799151465994,
+        "events": 1
+      },
+      {
+        "a": "0x44d6abc3cef25e1f377445b98136eaa8a88a47c2",
+        "static": 0.6098426183690375,
+        "dynamic": 0,
+        "total": 0.6098426183690375,
+        "events": 1
+      },
+      {
+        "a": "0xc5c74705eebcb1ddbf600155c998c9c515d534a3",
+        "static": 0.6097310877662981,
+        "dynamic": 0,
+        "total": 0.6097310877662981,
+        "events": 1
+      },
+      {
+        "a": "0xb723b12b0dc692bc8f65562f02b5c51b65af89b5",
+        "static": 0.6075709808473596,
+        "dynamic": 0,
+        "total": 0.6075709808473596,
+        "events": 1
+      },
+      {
+        "a": "0x582d82e5834bd1069e0d30d9812de9b5caf557a5",
+        "static": 0.5998036033887257,
+        "dynamic": 0,
+        "total": 0.5998036033887257,
+        "events": 1
+      },
+      {
+        "a": "0xfac13125fadb8d006b2a681382e997bc909e2d1d",
+        "static": 0.597402005100373,
+        "dynamic": 0,
+        "total": 0.597402005100373,
+        "events": 1
+      },
+      {
+        "a": "0xe547918e4eaaf22838033d7ffe8bab84ba9df691",
+        "static": 0.5927706577950327,
+        "dynamic": 0,
+        "total": 0.5927706577950327,
+        "events": 1
+      },
+      {
+        "a": "0xe40fed4bd48072faa033cedf119a3998dcc5f7db",
+        "static": 0.5906365932252734,
+        "dynamic": 0,
+        "total": 0.5906365932252734,
+        "events": 1
+      },
+      {
+        "a": "0x66b760b3ceab81db88bcf3c0f542c5e6f72cf57c",
+        "static": 0.5848733943135227,
+        "dynamic": 0,
+        "total": 0.5848733943135227,
+        "events": 1
+      },
+      {
+        "a": "0x4bee04d8db61152d1fc8892228937fe7c2306d2a",
+        "static": 0.5828063141037172,
+        "dynamic": 0,
+        "total": 0.5828063141037172,
+        "events": 1
+      },
+      {
+        "a": "0x581647b265ebc10cb1fdea9e994cf26c2eaac44a",
+        "static": 0.5819118135374048,
+        "dynamic": 0,
+        "total": 0.5819118135374048,
+        "events": 1
+      },
+      {
+        "a": "0xa96e0e1618010b61cc2b271d3bc10d1a098639c5",
+        "static": 0.581365504337457,
+        "dynamic": 0,
+        "total": 0.581365504337457,
+        "events": 1
+      },
+      {
+        "a": "0xd9250fd10ad844eb4f12d628849e16c9a9696395",
+        "static": 0.580669985833453,
+        "dynamic": 0,
+        "total": 0.580669985833453,
+        "events": 1
+      },
+      {
+        "a": "0x5d02fd67c093f7550c119289b5e34bc86f476b10",
+        "static": 0.577763822955474,
+        "dynamic": 0,
+        "total": 0.577763822955474,
+        "events": 1
+      },
+      {
+        "a": "0x49c25f2a783cefa80e393d7deccb7f99cce02fca",
+        "static": 0.5619911826662446,
+        "dynamic": 0,
+        "total": 0.5619911826662446,
+        "events": 1
+      },
+      {
+        "a": "0x31f92322e1cbc4191a818b5690bc8eb942bdcb59",
+        "static": 0.5581823127188394,
+        "dynamic": 0,
+        "total": 0.5581823127188394,
+        "events": 1
+      },
+      {
+        "a": "0x0b9d39478c80fdbd7ba15ddb25e7ed90ab210a68",
+        "static": 0.5569232605760426,
+        "dynamic": 0,
+        "total": 0.5569232605760426,
+        "events": 1
+      },
+      {
+        "a": "0xb37160b8b08689637f11e1599a22dea428053333",
+        "static": 0.5510334344859572,
+        "dynamic": 0,
+        "total": 0.5510334344859572,
+        "events": 1
+      },
+      {
+        "a": "0xa179fecc59b29e128b0abd64c1364e06703ae7ba",
+        "static": 0.5495234204660067,
+        "dynamic": 0,
+        "total": 0.5495234204660067,
+        "events": 1
+      },
+      {
         "a": "0x4829c52a055de67e33f7adce84a05062ae39c86f",
         "static": 0.5492109975413003,
         "dynamic": 0,
         "total": 0.5492109975413003,
+        "events": 1
+      },
+      {
+        "a": "0x09e64d99e50ef7f8100cfd7820e148ab3b67f531",
+        "static": 0.5377685278744848,
+        "dynamic": 0,
+        "total": 0.5377685278744848,
         "events": 1
       },
       {
@@ -4600,10 +4943,290 @@
         "events": 1
       },
       {
+        "a": "0x0f9301a01fca0dda9ead557b51bf76a3e845258b",
+        "static": 0.5270669890410775,
+        "dynamic": 0,
+        "total": 0.5270669890410775,
+        "events": 1
+      },
+      {
+        "a": "0x2e80094f82f35c8285d036a706076949d1fb29af",
+        "static": 0.5270669890410775,
+        "dynamic": 0,
+        "total": 0.5270669890410775,
+        "events": 1
+      },
+      {
+        "a": "0xdf0d6fc8d18d2e388212e204a71a4493295a125f",
+        "static": 0.5227260180550273,
+        "dynamic": 0,
+        "total": 0.5227260180550273,
+        "events": 1
+      },
+      {
+        "a": "0xd0f2d4aa294741d9b0ee87fc776951535b6ff621",
+        "static": 0.5204982270954049,
+        "dynamic": 0,
+        "total": 0.5204982270954049,
+        "events": 1
+      },
+      {
+        "a": "0xba0d5d30c450c6c1863f18624437bcde9c4fb17b",
+        "static": 0.5061903793197042,
+        "dynamic": 0,
+        "total": 0.5061903793197042,
+        "events": 1
+      },
+      {
         "a": "0x57693199bdd5c3d69a4bf9307cce482a2b04f5c2",
         "static": 0.501018776994355,
         "dynamic": 0,
         "total": 0.501018776994355,
+        "events": 1
+      },
+      {
+        "a": "0x4b7fbcfeb29148e6e999602944f8ee36dc4bc878",
+        "static": 0.4977663721182868,
+        "dynamic": 0,
+        "total": 0.4977663721182868,
+        "events": 1
+      },
+      {
+        "a": "0x4ac9b930c9ae3f1a9572b8a9f93f29914be0198d",
+        "static": 0.49190526622622127,
+        "dynamic": 0,
+        "total": 0.49190526622622127,
+        "events": 1
+      },
+      {
+        "a": "0xc157bfc128b1a745f635d2a27d93751df5ef3be1",
+        "static": 0.48804063786605,
+        "dynamic": 0,
+        "total": 0.48804063786605,
+        "events": 1
+      },
+      {
+        "a": "0x9f403113e8d4331393a26eba636dba0146d9371f",
+        "static": 0.4854566490306088,
+        "dynamic": 0,
+        "total": 0.4854566490306088,
+        "events": 1
+      },
+      {
+        "a": "0xefae8965fda5132911f58cf490e69946dff926ec",
+        "static": 0.47759926375413336,
+        "dynamic": 0,
+        "total": 0.47759926375413336,
+        "events": 1
+      },
+      {
+        "a": "0x818aa98bc192985383639b2a830b5f5eb805c78c",
+        "static": 0.4775023149283689,
+        "dynamic": 0,
+        "total": 0.4775023149283689,
+        "events": 1
+      },
+      {
+        "a": "0x77ee18d19a09abd325af70c3be387ebff1f113ac",
+        "static": 0.4694799403355676,
+        "dynamic": 0,
+        "total": 0.4694799403355676,
+        "events": 1
+      },
+      {
+        "a": "0x4b24a33ca75d8fa1b13b45d2704b7787ab1e21e2",
+        "static": 0.46620072964088766,
+        "dynamic": 0,
+        "total": 0.46620072964088766,
+        "events": 1
+      },
+      {
+        "a": "0xa95ba75b2042132e6afe91788d71e474caafeed5",
+        "static": 0.4642044907597336,
+        "dynamic": 0,
+        "total": 0.4642044907597336,
+        "events": 1
+      },
+      {
+        "a": "0xbc6d58d9951e25ba2bc866ff638414ca4926ac29",
+        "static": 0.46377858447073855,
+        "dynamic": 0,
+        "total": 0.46377858447073855,
+        "events": 1
+      },
+      {
+        "a": "0xbd7c6b94d738453df38f6c7e12f50111f6f8dad6",
+        "static": 0.4609016313663351,
+        "dynamic": 0,
+        "total": 0.4609016313663351,
+        "events": 1
+      },
+      {
+        "a": "0xd5fc5a5461d82181c5ab2753351fbf089e76bd72",
+        "static": 0.4607329756557911,
+        "dynamic": 0,
+        "total": 0.4607329756557911,
+        "events": 1
+      },
+      {
+        "a": "0x9f5aa461dacc0e3f9c941512c0a3bd45e50f2a1d",
+        "static": 0.45686239849584764,
+        "dynamic": 0,
+        "total": 0.45686239849584764,
+        "events": 1
+      },
+      {
+        "a": "0xfb04819972ae9d194b6d0cefb103cff272bba104",
+        "static": 0.4536839586176522,
+        "dynamic": 0,
+        "total": 0.4536839586176522,
+        "events": 1
+      },
+      {
+        "a": "0xab9947c78e65cc112186d92076331c880fd9b77d",
+        "static": 0.4530237031664339,
+        "dynamic": 0,
+        "total": 0.4530237031664339,
+        "events": 1
+      },
+      {
+        "a": "0xc84eacfa22876887ec76cc3a1f9b7e6ec8854c69",
+        "static": 0.45051442009268183,
+        "dynamic": 0,
+        "total": 0.45051442009268183,
+        "events": 1
+      },
+      {
+        "a": "0x41e6998591d876040882432de77baf0dddba039c",
+        "static": 0.45030288508521565,
+        "dynamic": 0,
+        "total": 0.45030288508521565,
+        "events": 1
+      },
+      {
+        "a": "0xbe4615d1966f6d54a5bbde2851d2dfbb6deec443",
+        "static": 0.4472280400269157,
+        "dynamic": 0,
+        "total": 0.4472280400269157,
+        "events": 1
+      },
+      {
+        "a": "0xc17ab7b0ee26af89cda75cd94268b6d75d6e6da2",
+        "static": 0.4438152235488016,
+        "dynamic": 0,
+        "total": 0.4438152235488016,
+        "events": 1
+      },
+      {
+        "a": "0xb4d2843a171ff8d3bc2e0d1ecd0476a1626af375",
+        "static": 0.44209868095678306,
+        "dynamic": 0,
+        "total": 0.44209868095678306,
+        "events": 1
+      },
+      {
+        "a": "0x7b63a3e4e1d396d4ad22e3d603f6db7156d5be60",
+        "static": 0.44132316922991527,
+        "dynamic": 0,
+        "total": 0.44132316922991527,
+        "events": 1
+      },
+      {
+        "a": "0x802d3376416c38bca80aeca67c59771355b82931",
+        "static": 0.43672390393193466,
+        "dynamic": 0,
+        "total": 0.43672390393193466,
+        "events": 1
+      },
+      {
+        "a": "0x1d1d8c5da405d683a5f7816cf1796deee0e86a4a",
+        "static": 0.4310855646228575,
+        "dynamic": 0,
+        "total": 0.4310855646228575,
+        "events": 1
+      },
+      {
+        "a": "0xcebaa9b6a56dac2abc029c0699722d65ce8cc7ad",
+        "static": 0.4281390928880009,
+        "dynamic": 0,
+        "total": 0.4281390928880009,
+        "events": 1
+      },
+      {
+        "a": "0x82323643ee6ffd21a99a65e508cbcbe419ddd9d1",
+        "static": 0.42662168876746503,
+        "dynamic": 0,
+        "total": 0.42662168876746503,
+        "events": 1
+      },
+      {
+        "a": "0x8e1aad73aa4790f63a04b380037f0dc6e9cf4254",
+        "static": 0.42642817193779464,
+        "dynamic": 0,
+        "total": 0.42642817193779464,
+        "events": 1
+      },
+      {
+        "a": "0x47295690cb991279fc166a244b637559f3f26683",
+        "static": 0.42564725994867586,
+        "dynamic": 0,
+        "total": 0.42564725994867586,
+        "events": 1
+      },
+      {
+        "a": "0x21d682904618e190d30d82d25a32e0d8d618cd6e",
+        "static": 0.42526944750384255,
+        "dynamic": 0,
+        "total": 0.42526944750384255,
+        "events": 1
+      },
+      {
+        "a": "0x1b42ea74628ee76186e1773ee14449f4ee58660f",
+        "static": 0.4251787315374364,
+        "dynamic": 0,
+        "total": 0.4251787315374364,
+        "events": 1
+      },
+      {
+        "a": "0xf1ec96a8cc0015d0067ede0a3704e1e66c01fabd",
+        "static": 0.4243464864091578,
+        "dynamic": 0,
+        "total": 0.4243464864091578,
+        "events": 1
+      },
+      {
+        "a": "0xbcc86dbe359608b40154ed82b8472661c8a310d6",
+        "static": 0.4225596818409156,
+        "dynamic": 0,
+        "total": 0.4225596818409156,
+        "events": 1
+      },
+      {
+        "a": "0x8ab42998d4aeaefc5f12d631215b878cb5846828",
+        "static": 0.41937558554591853,
+        "dynamic": 0,
+        "total": 0.41937558554591853,
+        "events": 1
+      },
+      {
+        "a": "0xe7b245809c26aa4c66a5a4559bd0d3da2ad4850f",
+        "static": 0.4192589865437649,
+        "dynamic": 0,
+        "total": 0.4192589865437649,
+        "events": 1
+      },
+      {
+        "a": "0xf52dc025ddc9c05d252ce92a113fc14a4a0946cf",
+        "static": 0.4166784205773833,
+        "dynamic": 0,
+        "total": 0.4166784205773833,
+        "events": 1
+      },
+      {
+        "a": "0x9849c9f8bf54c661b2132407bc8d5c5333668b18",
+        "static": 0.41605150880887226,
+        "dynamic": 0,
+        "total": 0.41605150880887226,
         "events": 1
       },
       {
@@ -4614,10 +5237,80 @@
         "events": 1
       },
       {
+        "a": "0x9a51d5937a65b09183261059eb51bbd9d0c471d2",
+        "static": 0.41360900773111586,
+        "dynamic": 0,
+        "total": 0.41360900773111586,
+        "events": 1
+      },
+      {
+        "a": "0xc9850c43cf3eda74b98a59189d556824048312b3",
+        "static": 0.41265748988248735,
+        "dynamic": 0,
+        "total": 0.41265748988248735,
+        "events": 1
+      },
+      {
+        "a": "0x310c517c8299c6e63e248421501a6c4938a596a8",
+        "static": 0.40870010917530336,
+        "dynamic": 0,
+        "total": 0.40870010917530336,
+        "events": 1
+      },
+      {
+        "a": "0xe649a2b3fe19f966ba15a990ce5e0380d65562f0",
+        "static": 0.4084818489038041,
+        "dynamic": 0,
+        "total": 0.4084818489038041,
+        "events": 1
+      },
+      {
+        "a": "0xf24a6fd47613ea12614f89a995e3a568ff7be7cf",
+        "static": 0.40807476365682144,
+        "dynamic": 0,
+        "total": 0.40807476365682144,
+        "events": 1
+      },
+      {
+        "a": "0x385179e92a6d9c05d859be7d4540e647d78b98b9",
+        "static": 0.40769585369236394,
+        "dynamic": 0,
+        "total": 0.40769585369236394,
+        "events": 1
+      },
+      {
+        "a": "0x144a0f2dc4fa73601388d1c21aabf2b649982ec0",
+        "static": 0.4065690067080356,
+        "dynamic": 0,
+        "total": 0.4065690067080356,
+        "events": 1
+      },
+      {
+        "a": "0xa7e5513ae09947fc4e772606ade476b907d2ceb2",
+        "static": 0.40429514979055475,
+        "dynamic": 0,
+        "total": 0.40429514979055475,
+        "events": 1
+      },
+      {
         "a": "0xe4e2ed87ee3c628fcb31a48bb3ab9ef6d16cc427",
         "static": 0.40401824813479814,
         "dynamic": 0,
         "total": 0.40401824813479814,
+        "events": 1
+      },
+      {
+        "a": "0x0fbfd711ce356dd63a9a8a8b9e7e17595e235c91",
+        "static": 0.40291929982901975,
+        "dynamic": 0,
+        "total": 0.40291929982901975,
+        "events": 1
+      },
+      {
+        "a": "0x1f12af8f8f0a365d0bdd601cee17b02dfa23b346",
+        "static": 0.4025757655296027,
+        "dynamic": 0,
+        "total": 0.4025757655296027,
         "events": 1
       },
       {
@@ -4628,6 +5321,69 @@
         "events": 1
       },
       {
+        "a": "0xa9cb48924222ebc18b4f878383d52ee90a02299d",
+        "static": 0.40236867056989983,
+        "dynamic": 0,
+        "total": 0.40236867056989983,
+        "events": 1
+      },
+      {
+        "a": "0xefc43f197d9afa1e265ef307a3fbc9e0ec7bd0a9",
+        "static": 0.40214961898140145,
+        "dynamic": 0,
+        "total": 0.40214961898140145,
+        "events": 1
+      },
+      {
+        "a": "0xa446dc0b81489b2caedaccb1ad2bf3832cab30e5",
+        "static": 0.4019840109686157,
+        "dynamic": 0,
+        "total": 0.4019840109686157,
+        "events": 1
+      },
+      {
+        "a": "0x11cf3f41abf117113d27e877527a9c656f9bd95d",
+        "static": 0.4002314198497822,
+        "dynamic": 0,
+        "total": 0.4002314198497822,
+        "events": 1
+      },
+      {
+        "a": "0x3dea3758d4f6f9c849c56724cf40e4ff7c19b287",
+        "static": 0.39865556101501265,
+        "dynamic": 0,
+        "total": 0.39865556101501265,
+        "events": 1
+      },
+      {
+        "a": "0x49ecaabe188cce74c686106885729144bd364c11",
+        "static": 0.39862097990409,
+        "dynamic": 0,
+        "total": 0.39862097990409,
+        "events": 1
+      },
+      {
+        "a": "0xf438ebc2068ebf91e07ac40e742f8dc6d67e9841",
+        "static": 0.39785927054151915,
+        "dynamic": 0,
+        "total": 0.39785927054151915,
+        "events": 1
+      },
+      {
+        "a": "0x29c8f9d351088e0dcfd9afbc46d131d58e62cf6c",
+        "static": 0.3956227752031824,
+        "dynamic": 0,
+        "total": 0.3956227752031824,
+        "events": 1
+      },
+      {
+        "a": "0xedaea06cce06dfd3f41ab52f8f3bca7cc66faa9b",
+        "static": 0.39448770246792225,
+        "dynamic": 0,
+        "total": 0.39448770246792225,
+        "events": 1
+      },
+      {
         "a": "0x727c4796edcfe6cefd11e5a1e9a87b468a8de6d9",
         "static": 0.3943,
         "dynamic": 0,
@@ -4635,10 +5391,150 @@
         "events": 1
       },
       {
+        "a": "0x0ab4b42dd2e30d0568156fc0198dd7da70d29509",
+        "static": 0.3922447082842538,
+        "dynamic": 0,
+        "total": 0.3922447082842538,
+        "events": 1
+      },
+      {
+        "a": "0x23c6b8944d4ce671f82b0b91fbf07db0e3303b7e",
+        "static": 0.3914511701276184,
+        "dynamic": 0,
+        "total": 0.3914511701276184,
+        "events": 1
+      },
+      {
+        "a": "0x08f22cad062fd1bd30ae10bcbabd0b1e9a9a9373",
+        "static": 0.3911639059093408,
+        "dynamic": 0,
+        "total": 0.3911639059093408,
+        "events": 1
+      },
+      {
+        "a": "0xbd72a3da5ee459931ecb20936163bbb53ae60665",
+        "static": 0.39113878890171105,
+        "dynamic": 0,
+        "total": 0.39113878890171105,
+        "events": 1
+      },
+      {
+        "a": "0x0fc41b4f0462a488962b41176a987219ff8b407b",
+        "static": 0.39113878890171105,
+        "dynamic": 0,
+        "total": 0.39113878890171105,
+        "events": 1
+      },
+      {
+        "a": "0x9e71619be866ec80f6ca6dcff0d0ae8cc32535ba",
+        "static": 0.3906323019384385,
+        "dynamic": 0,
+        "total": 0.3906323019384385,
+        "events": 1
+      },
+      {
+        "a": "0x80c12634cb634dc6f7fa7dbe7267a3be7e5541bd",
+        "static": 0.3904730085316122,
+        "dynamic": 0,
+        "total": 0.3904730085316122,
+        "events": 1
+      },
+      {
+        "a": "0xb1d79d1b2b3b0c1c1281af8ba2e2872d59d5e4a8",
+        "static": 0.38876976487544185,
+        "dynamic": 0,
+        "total": 0.38876976487544185,
+        "events": 1
+      },
+      {
+        "a": "0x99409ffd61157232ac874ec8d47c9213d9e0ce38",
+        "static": 0.38876976487544185,
+        "dynamic": 0,
+        "total": 0.38876976487544185,
+        "events": 1
+      },
+      {
+        "a": "0x1efe4b8b6ce38f66885d30bba6683c91a0bb1bd3",
+        "static": 0.38795221397648016,
+        "dynamic": 0,
+        "total": 0.38795221397648016,
+        "events": 1
+      },
+      {
+        "a": "0x4ed5a85efdd9b154d3d65cd518ccea9d4c85cfca",
+        "static": 0.3874060613243099,
+        "dynamic": 0,
+        "total": 0.3874060613243099,
+        "events": 1
+      },
+      {
+        "a": "0x805d0ea55dc324fe8f779a22f20d55e70ac71332",
+        "static": 0.3870320736699382,
+        "dynamic": 0,
+        "total": 0.3870320736699382,
+        "events": 1
+      },
+      {
         "a": "0xbd324925bed6c4bc75a096d84744bf878e4a90e3",
         "static": 0.3867128494505895,
         "dynamic": 0,
         "total": 0.3867128494505895,
+        "events": 1
+      },
+      {
+        "a": "0x1ae98d6f5f237297caba67832566ae0f5cedde06",
+        "static": 0.3863232520425949,
+        "dynamic": 0,
+        "total": 0.3863232520425949,
+        "events": 1
+      },
+      {
+        "a": "0x5b03b320c7df5255c92ed626ba7b656f07fb25a5",
+        "static": 0.3851,
+        "dynamic": 0,
+        "total": 0.3851,
+        "events": 1
+      },
+      {
+        "a": "0x60bcd4c0afb5b5922f9319868df153db6ac66f4c",
+        "static": 0.3850352498622478,
+        "dynamic": 0,
+        "total": 0.3850352498622478,
+        "events": 1
+      },
+      {
+        "a": "0x12283cf8a81273f5bd550ce3f885dc4705345ad7",
+        "static": 0.38486958509894875,
+        "dynamic": 0,
+        "total": 0.38486958509894875,
+        "events": 1
+      },
+      {
+        "a": "0xbb0038f6c67784986d39a190e50442def8576fce",
+        "static": 0.3846911954550353,
+        "dynamic": 0,
+        "total": 0.3846911954550353,
+        "events": 1
+      },
+      {
+        "a": "0x31a61eb232eb2ec092e37be1de6a1161dac404de",
+        "static": 0.38455449157571187,
+        "dynamic": 0,
+        "total": 0.38455449157571187,
+        "events": 1
+      },
+      {
+        "a": "0x0b7bf1ae17c853c97eba8d799ce7c5f8f2386bf9",
+        "static": 0.3839999954632015,
+        "dynamic": 0,
+        "total": 0.3839999954632015,
+        "events": 1
+      },
+      {
+        "a": "0x16e71e55dc65aa5b6f45da2b76e96a5ddfc19359",
+        "static": 0.3839999954632015,
+        "dynamic": 0,
+        "total": 0.3839999954632015,
         "events": 1
       },
       {
@@ -4663,10 +5559,66 @@
         "events": 1
       },
       {
+        "a": "0xe5cb589880f13022daa3958061f32f8a9f086ce7",
+        "static": 0.38241024252773254,
+        "dynamic": 0,
+        "total": 0.38241024252773254,
+        "events": 1
+      },
+      {
+        "a": "0x95212ab034a68a6c58ca93d70cd7c332c6a6dc93",
+        "static": 0.3820972189987081,
+        "dynamic": 0,
+        "total": 0.3820972189987081,
+        "events": 1
+      },
+      {
+        "a": "0x9d1692c16d97da77970f4389a81f6e373b3a5d52",
+        "static": 0.3804882465293049,
+        "dynamic": 0,
+        "total": 0.3804882465293049,
+        "events": 1
+      },
+      {
+        "a": "0x2cf7709457f85ea1581b0a75b1c9d30033fd29af",
+        "static": 0.38030543251318344,
+        "dynamic": 0,
+        "total": 0.38030543251318344,
+        "events": 1
+      },
+      {
+        "a": "0x5155030eba7f64f549dbb8de65ddd41d13850b55",
+        "static": 0.3784,
+        "dynamic": 0,
+        "total": 0.3784,
+        "events": 1
+      },
+      {
+        "a": "0x21e9fba937c2efdf24ddaa6089266e70de11f3ce",
+        "static": 0.37838040624475155,
+        "dynamic": 0,
+        "total": 0.37838040624475155,
+        "events": 1
+      },
+      {
+        "a": "0xd3ac0bbf35e4641812c63ce54fd938e21cd01e26",
+        "static": 0.37794120665089037,
+        "dynamic": 0,
+        "total": 0.37794120665089037,
+        "events": 1
+      },
+      {
         "a": "0xb3b14f56f9f6c76e3d58c6cd710d3e2980c9be7b",
         "static": 0.376920867017342,
         "dynamic": 0,
         "total": 0.376920867017342,
+        "events": 1
+      },
+      {
+        "a": "0xaf25c960b221a95f237f5b9a423a52bb375db8cf",
+        "static": 0.3761060217019632,
+        "dynamic": 0,
+        "total": 0.3761060217019632,
         "events": 1
       },
       {
@@ -4684,10 +5636,52 @@
         "events": 1
       },
       {
+        "a": "0xddbbc4ad497bac9dc6bd1b29ced5365372c3972b",
+        "static": 0.37444938795661864,
+        "dynamic": 0,
+        "total": 0.37444938795661864,
+        "events": 1
+      },
+      {
+        "a": "0x9e3814aaf993056ae8ede3aa300571e2452893ea",
+        "static": 0.3735444097312717,
+        "dynamic": 0,
+        "total": 0.3735444097312717,
+        "events": 1
+      },
+      {
+        "a": "0x2143dea90a48cf722e433452226f85e16dfd0bce",
+        "static": 0.3734190293606919,
+        "dynamic": 0,
+        "total": 0.3734190293606919,
+        "events": 1
+      },
+      {
+        "a": "0x25b1622fca4b5db26798e56b9a68fccb8ea9bb15",
+        "static": 0.37340235277635225,
+        "dynamic": 0,
+        "total": 0.37340235277635225,
+        "events": 1
+      },
+      {
         "a": "0x341a4e50bff8bc2d636c4281c10ba68cc49e5e47",
         "static": 0.37324489980672115,
         "dynamic": 0,
         "total": 0.37324489980672115,
+        "events": 1
+      },
+      {
+        "a": "0xd9881eb8ea57ee6269612a5f976f9fad84b5180d",
+        "static": 0.3731636671652701,
+        "dynamic": 0,
+        "total": 0.3731636671652701,
+        "events": 1
+      },
+      {
+        "a": "0x95b297a201b540afd6c85b20cd16aa017a411257",
+        "static": 0.3728407840642838,
+        "dynamic": 0,
+        "total": 0.3728407840642838,
         "events": 1
       },
       {
@@ -4698,10 +5692,80 @@
         "events": 1
       },
       {
+        "a": "0x3384d73e8ca63afbc26dd5a1f0a52ab9b50c8db1",
+        "static": 0.3709576633622259,
+        "dynamic": 0,
+        "total": 0.3709576633622259,
+        "events": 1
+      },
+      {
+        "a": "0xa32b5c6ae9b1dc83e5f37615180a7e2bbb5b5729",
+        "static": 0.37074422261960693,
+        "dynamic": 0,
+        "total": 0.37074422261960693,
+        "events": 1
+      },
+      {
+        "a": "0xdf1d873d0c329c0434d7836ea96b95d89d14542c",
+        "static": 0.3705915094480395,
+        "dynamic": 0,
+        "total": 0.3705915094480395,
+        "events": 1
+      },
+      {
+        "a": "0x54fe8fe0d4b69b66f55256305e3cb4a7fbd1cc97",
+        "static": 0.3692987938587604,
+        "dynamic": 0,
+        "total": 0.3692987938587604,
+        "events": 1
+      },
+      {
+        "a": "0x87eef593bda791803bc633df318b512424b221f7",
+        "static": 0.3689045724143583,
+        "dynamic": 0,
+        "total": 0.3689045724143583,
+        "events": 1
+      },
+      {
+        "a": "0x0aca85cd1c3663ca056f937025f6e2743aaeeaa0",
+        "static": 0.36750425821180366,
+        "dynamic": 0,
+        "total": 0.36750425821180366,
+        "events": 1
+      },
+      {
         "a": "0x882c4316537873810e606205a783e837f087ba1b",
         "static": 0.36717907286736584,
         "dynamic": 0,
         "total": 0.36717907286736584,
+        "events": 1
+      },
+      {
+        "a": "0xc8796f8bbc14319de66b11075d2d5f32abeef555",
+        "static": 0.366435325341097,
+        "dynamic": 0,
+        "total": 0.366435325341097,
+        "events": 1
+      },
+      {
+        "a": "0x6ca8e7875f9ce72b1f56976ffbd0496b6d8dd908",
+        "static": 0.3663844394245157,
+        "dynamic": 0,
+        "total": 0.3663844394245157,
+        "events": 1
+      },
+      {
+        "a": "0xb82df7482a295113e19de3b56a591880c2a84f7e",
+        "static": 0.36610643637026513,
+        "dynamic": 0,
+        "total": 0.36610643637026513,
+        "events": 1
+      },
+      {
+        "a": "0x4414fc9378e3f252d54ba389673d5fcb8460001a",
+        "static": 0.3654942968300483,
+        "dynamic": 0,
+        "total": 0.3654942968300483,
         "events": 1
       },
       {
@@ -4712,10 +5776,150 @@
         "events": 1
       },
       {
+        "a": "0xeb51500efa71f312e2a18f60bc849c27b18def08",
+        "static": 0.36422778212473333,
+        "dynamic": 0,
+        "total": 0.36422778212473333,
+        "events": 1
+      },
+      {
         "a": "0x4098d4f9bda1ec5a6e40e167543d11ce75479b5e",
         "static": 0.3637438537227533,
         "dynamic": 0,
         "total": 0.3637438537227533,
+        "events": 1
+      },
+      {
+        "a": "0x51c90cce397dcd401f7912e09bea4a426ae58cef",
+        "static": 0.3620837748580265,
+        "dynamic": 0,
+        "total": 0.3620837748580265,
+        "events": 1
+      },
+      {
+        "a": "0xf7e3df93378ca0aec519aa10759803a826d96b8f",
+        "static": 0.36158052683645314,
+        "dynamic": 0,
+        "total": 0.36158052683645314,
+        "events": 1
+      },
+      {
+        "a": "0x40954cf79616163fddd810b5f25667a133f760c9",
+        "static": 0.36158052683645314,
+        "dynamic": 0,
+        "total": 0.36158052683645314,
+        "events": 1
+      },
+      {
+        "a": "0x2ac476d0916faaa92c02c523d2de67e2a3f42e11",
+        "static": 0.36133592337781045,
+        "dynamic": 0,
+        "total": 0.36133592337781045,
+        "events": 1
+      },
+      {
+        "a": "0x710be7619d06514e65f3289fe5a2666a97face5d",
+        "static": 0.3600948183503185,
+        "dynamic": 0,
+        "total": 0.3600948183503185,
+        "events": 1
+      },
+      {
+        "a": "0x34c73b683a3e35d9fa3b70ba06cc22bb3d40f01e",
+        "static": 0.35967131533406616,
+        "dynamic": 0,
+        "total": 0.35967131533406616,
+        "events": 1
+      },
+      {
+        "a": "0x3641fcdc4ce1020cb1897933c9d79b5dd858b6be",
+        "static": 0.3594256338325127,
+        "dynamic": 0,
+        "total": 0.3594256338325127,
+        "events": 1
+      },
+      {
+        "a": "0x4b59473b8d1e8a9ec065bbed0fa39f53e7188e42",
+        "static": 0.3588139953276662,
+        "dynamic": 0,
+        "total": 0.3588139953276662,
+        "events": 1
+      },
+      {
+        "a": "0xdeb3bc191f653579497ef45d58458436baee9054",
+        "static": 0.3587485412238292,
+        "dynamic": 0,
+        "total": 0.3587485412238292,
+        "events": 1
+      },
+      {
+        "a": "0x1846123fecc98d62b5771388a57eded531ee5999",
+        "static": 0.3586402420394735,
+        "dynamic": 0,
+        "total": 0.3586402420394735,
+        "events": 1
+      },
+      {
+        "a": "0x1599406f2c4e2e7798f84121ccdd0c51007ef14e",
+        "static": 0.3586296912595668,
+        "dynamic": 0,
+        "total": 0.3586296912595668,
+        "events": 1
+      },
+      {
+        "a": "0x86683a48bec7fe4f7372e10e50ce0d99e0000c1f",
+        "static": 0.35823687507502905,
+        "dynamic": 0,
+        "total": 0.35823687507502905,
+        "events": 1
+      },
+      {
+        "a": "0x4bc12133e1cff5d118ebf09f7b54dac1142bd564",
+        "static": 0.358,
+        "dynamic": 0,
+        "total": 0.358,
+        "events": 1
+      },
+      {
+        "a": "0x5a82271afec47f057165dede8c2b736fcd66206c",
+        "static": 0.3573684247342266,
+        "dynamic": 0,
+        "total": 0.3573684247342266,
+        "events": 1
+      },
+      {
+        "a": "0x7eead9e7a74ffb812f59b28c85574d5cabf174fe",
+        "static": 0.3569015066144431,
+        "dynamic": 0,
+        "total": 0.3569015066144431,
+        "events": 1
+      },
+      {
+        "a": "0x0aa8bda7ee475b1a4a20a694b64672d9b430aee8",
+        "static": 0.35526770980000655,
+        "dynamic": 0,
+        "total": 0.35526770980000655,
+        "events": 1
+      },
+      {
+        "a": "0xd04b6df1a5f9d603deed04c37319e2a2d7f49361",
+        "static": 0.3543097364851267,
+        "dynamic": 0,
+        "total": 0.3543097364851267,
+        "events": 1
+      },
+      {
+        "a": "0xf5455d62d5976a33c74b82118ef93234b8fad3a6",
+        "static": 0.3540045470481891,
+        "dynamic": 0,
+        "total": 0.3540045470481891,
+        "events": 1
+      },
+      {
+        "a": "0x9427e1a1e01cabc420934e697af97daf1ca279dc",
+        "static": 0.35387237411097233,
+        "dynamic": 0,
+        "total": 0.35387237411097233,
         "events": 1
       },
       {
@@ -4726,6 +5930,13 @@
         "events": 1
       },
       {
+        "a": "0xd079217ee6132cdc0fb303ee4f6038aa8d9e267d",
+        "static": 0.3526127682043792,
+        "dynamic": 0,
+        "total": 0.3526127682043792,
+        "events": 1
+      },
+      {
         "a": "0xe44a6abeeef084027744963592c2df8572afc8bb",
         "static": 0.3521300761583332,
         "dynamic": 0,
@@ -4733,1230 +5944,124 @@
         "events": 1
       },
       {
-        "a": "0x83cbe4634431129ccc46363f105cb7bec057cd7f",
-        "static": 0.3471522284123132,
+        "a": "0x52a5d5c2f66fe6373ee4a19d8942417dab617d81",
+        "static": 0.3515,
         "dynamic": 0,
-        "total": 0.3471522284123132,
-        "events": 1
-      },
-      {
-        "a": "0xe720453bcc2b0d13b625d832669f676380522df1",
-        "static": 0.342134997415408,
-        "dynamic": 0,
-        "total": 0.342134997415408,
-        "events": 1
-      },
-      {
-        "a": "0x27436a645e592bd5b893af656b433e8ae5f73075",
-        "static": 0.3365251105259962,
-        "dynamic": 0,
-        "total": 0.3365251105259962,
-        "events": 1
-      },
-      {
-        "a": "0x191a22ba4f8c9b09c218209fbb087b00b380f26c",
-        "static": 0.33552274113461084,
-        "dynamic": 0,
-        "total": 0.33552274113461084,
-        "events": 1
-      },
-      {
-        "a": "0xc231e7b66e90f2121acd5f821e7d5937d8aa214a",
-        "static": 0.3321528088256202,
-        "dynamic": 0,
-        "total": 0.3321528088256202,
-        "events": 1
-      },
-      {
-        "a": "0x47f705416866d911c07f078e125398ebc9d60078",
-        "static": 0.33000365877358023,
-        "dynamic": 0,
-        "total": 0.33000365877358023,
-        "events": 1
-      },
-      {
-        "a": "0x671a46f0bd3adc5e20ba05b2896670c05fc2bcc4",
-        "static": 0.3263302846398911,
-        "dynamic": 0,
-        "total": 0.3263302846398911,
-        "events": 1
-      },
-      {
-        "a": "0xc11ce930ad2fd9e1a239597f8040006d2d70518b",
-        "static": 0.32587685554803025,
-        "dynamic": 0,
-        "total": 0.32587685554803025,
-        "events": 1
-      },
-      {
-        "a": "0xf8a0cff222c9fd5fb40ea93355690d41493e178c",
-        "static": 0.3212689767002343,
-        "dynamic": 0,
-        "total": 0.3212689767002343,
-        "events": 1
-      },
-      {
-        "a": "0x58cfe5ff01536fdf983baf062e18bf44f0d23927",
-        "static": 0.3104069813857202,
-        "dynamic": 0,
-        "total": 0.3104069813857202,
-        "events": 1
-      },
-      {
-        "a": "0xade4282d45bbaf5838675970d412e4dedcf02c67",
-        "static": 0.30862090790029617,
-        "dynamic": 0,
-        "total": 0.30862090790029617,
-        "events": 1
-      },
-      {
-        "a": "0x9047a945764b3cd1e4acf0136cb2ed776e38480e",
-        "static": 0.3083952689651206,
-        "dynamic": 0,
-        "total": 0.3083952689651206,
-        "events": 1
-      },
-      {
-        "a": "0x5144d76d927ebdc3abe12c5fc9906ab0a6b5aaf5",
-        "static": 0.29859591984477973,
-        "dynamic": 0,
-        "total": 0.29859591984477973,
-        "events": 1
-      },
-      {
-        "a": "0x3e05ebcf63e85f9013cbcd23154c4915da3d55b3",
-        "static": 0.2964960752222916,
-        "dynamic": 0,
-        "total": 0.2964960752222916,
-        "events": 1
-      },
-      {
-        "a": "0xbef8aaa35e3609463937fbba9bba88d7ed2d0652",
-        "static": 0.29636107781804155,
-        "dynamic": 0,
-        "total": 0.29636107781804155,
-        "events": 1
-      },
-      {
-        "a": "0x708d8377e46b031a0c444f8970d7b050ab4f58af",
-        "static": 0.29504684224214356,
-        "dynamic": 0,
-        "total": 0.29504684224214356,
-        "events": 1
-      },
-      {
-        "a": "0x13ad7b840ab23d0f6a527454dfdaf116c1b215eb",
-        "static": 0.28047332543085474,
-        "dynamic": 0,
-        "total": 0.28047332543085474,
-        "events": 1
-      },
-      {
-        "a": "0xf04a6536e756c1be6fe8a1d0c67e3cbf44b53967",
-        "static": 0.27565354373672335,
-        "dynamic": 0,
-        "total": 0.27565354373672335,
-        "events": 1
-      },
-      {
-        "a": "0x7166d4d084dbd0ab679e7859fb27c3d42445ac50",
-        "static": 0.26474223861241575,
-        "dynamic": 0,
-        "total": 0.26474223861241575,
-        "events": 1
-      },
-      {
-        "a": "0xa4a2484da7daac84d4abf94a281a2d7cb04e66ed",
-        "static": 0.2640029270188642,
-        "dynamic": 0,
-        "total": 0.2640029270188642,
-        "events": 1
-      },
-      {
-        "a": "0xeebb5dbc3b5bd79040d9104a89aad998714e2e13",
-        "static": 0.2570187818619426,
-        "dynamic": 0,
-        "total": 0.2570187818619426,
-        "events": 1
-      },
-      {
-        "a": "0x6e4e098092b49e63fb5d67cc04bafaed2f50243a",
-        "static": 0.2562181473715994,
-        "dynamic": 0,
-        "total": 0.2562181473715994,
-        "events": 1
-      },
-      {
-        "a": "0x90f49537a56e8cc433b8f69929cc1ec205c33f7d",
-        "static": 0.2532335125480659,
-        "dynamic": 0,
-        "total": 0.2532335125480659,
-        "events": 1
-      },
-      {
-        "a": "0x4c689b441ef512b4493daa5875faa294e2daaaee",
-        "static": 0.2504664519244881,
-        "dynamic": 0,
-        "total": 0.2504664519244881,
-        "events": 1
-      },
-      {
-        "a": "0xffb1befadb72da07bbc9c42da1539cee8f80b5fd",
-        "static": 0.25,
-        "dynamic": 0,
-        "total": 0.25,
-        "events": 1
-      },
-      {
-        "a": "0xe7f489a58b5ad5712b493c50f713b61bd6f7831a",
-        "static": 0.2477100788438789,
-        "dynamic": 0,
-        "total": 0.2477100788438789,
-        "events": 1
-      },
-      {
-        "a": "0x9a6598b4690449300a6b5aa94b10d6e6cd92028e",
-        "static": 0.24745900815317015,
-        "dynamic": 0,
-        "total": 0.24745900815317015,
-        "events": 1
-      },
-      {
-        "a": "0x56f559de048ad6f97ede0103547cc0c7c3df4f14",
-        "static": 0.24298968980837965,
-        "dynamic": 0,
-        "total": 0.24298968980837965,
-        "events": 1
-      },
-      {
-        "a": "0x89851dae992c910d8f9f2911f79b04c2895775fe",
-        "static": 0.23885152192979628,
-        "dynamic": 0,
-        "total": 0.23885152192979628,
-        "events": 1
-      },
-      {
-        "a": "0x0721c759650724a99b609405406ec0c0839598a2",
-        "static": 0.23485896571683118,
-        "dynamic": 0,
-        "total": 0.23485896571683118,
-        "events": 1
-      },
-      {
-        "a": "0xb0a2757f610aa9c12c260e001267b7af29384681",
-        "static": 0.23198649175419844,
-        "dynamic": 0,
-        "total": 0.23198649175419844,
-        "events": 1
-      },
-      {
-        "a": "0x0b3112b86f7f3f24f70613da77eccff034dc6884",
-        "static": 0.2306608631089337,
-        "dynamic": 0,
-        "total": 0.2306608631089337,
-        "events": 1
-      },
-      {
-        "a": "0x333a6321a087354de43e355e25fec1a05bdae2e3",
-        "static": 0.2224606811368746,
-        "dynamic": 0,
-        "total": 0.2224606811368746,
-        "events": 1
-      },
-      {
-        "a": "0x35f1f7d94474e4c6ecb71a750d81f2ea2d20500a",
-        "static": 0.22210055547946303,
-        "dynamic": 0,
-        "total": 0.22210055547946303,
-        "events": 1
-      },
-      {
-        "a": "0xaa5efb752bff9153df341538a7154cc12d7473e3",
-        "static": 0.2190222533992208,
-        "dynamic": 0,
-        "total": 0.2190222533992208,
-        "events": 1
-      },
-      {
-        "a": "0xf43466c389b4a14d3ded739f32699cb3f26e1314",
-        "static": 0.21841519793979788,
-        "dynamic": 0,
-        "total": 0.21841519793979788,
-        "events": 1
-      },
-      {
-        "a": "0xbec6b7d7efcbe4ef95bd6016f6e1d9cfffe66191",
-        "static": 0.21488838390465567,
-        "dynamic": 0,
-        "total": 0.21488838390465567,
-        "events": 1
-      },
-      {
-        "a": "0x53400b9f0a7c2a913ec1c2012ea287cecace5594",
-        "static": 0.21483059693663753,
-        "dynamic": 0,
-        "total": 0.21483059693663753,
-        "events": 1
-      },
-      {
-        "a": "0xf676eb7d7e88d2c9de554c832256569bf628b814",
-        "static": 0.2137117660344618,
-        "dynamic": 0,
-        "total": 0.2137117660344618,
-        "events": 1
-      },
-      {
-        "a": "0x7ff1e684ec5698c235f43f4608ca7e3414db3dc0",
-        "static": 0.21358978310158647,
-        "dynamic": 0,
-        "total": 0.21358978310158647,
-        "events": 1
-      },
-      {
-        "a": "0x39a0f7295523ef752f44a2e1a60b578d7d138b8b",
-        "static": 0.21320153288568044,
-        "dynamic": 0,
-        "total": 0.21320153288568044,
-        "events": 1
-      },
-      {
-        "a": "0x04ff6831eb45fa59768bd00c8d8035a7999aea4c",
-        "static": 0.2118735117522157,
-        "dynamic": 0,
-        "total": 0.2118735117522157,
-        "events": 1
-      },
-      {
-        "a": "0x2851a3a40dc24224b0c3a96a13f09183a4536f2a",
-        "static": 0.21127621778582237,
-        "dynamic": 0,
-        "total": 0.21127621778582237,
-        "events": 1
-      },
-      {
-        "a": "0x94151057463a8b8388ec292e1fc64343c4f084a3",
-        "static": 0.20598660643601088,
-        "dynamic": 0,
-        "total": 0.20598660643601088,
-        "events": 1
-      },
-      {
-        "a": "0x867b73d071b61a710e7af2f8a25fec4dde515be6",
-        "static": 0.20388468404561708,
-        "dynamic": 0,
-        "total": 0.20388468404561708,
-        "events": 1
-      },
-      {
-        "a": "0x65c08344424ddc412a117f58332a6a01596b120a",
-        "static": 0.20125486161657488,
-        "dynamic": 0,
-        "total": 0.20125486161657488,
-        "events": 1
-      },
-      {
-        "a": "0x607f6fb17ff6924112287496b1662d69106a2ded",
-        "static": 0.2002474255252211,
-        "dynamic": 0,
-        "total": 0.2002474255252211,
-        "events": 1
-      },
-      {
-        "a": "0x682c66b1337daca76c476832c28b32bc79d551eb",
-        "static": 0.19953123984335383,
-        "dynamic": 0,
-        "total": 0.19953123984335383,
-        "events": 1
-      },
-      {
-        "a": "0xdb9e68e754dcc50fdb02ec13b514931d0580aca2",
-        "static": 0.19539792224108968,
-        "dynamic": 0,
-        "total": 0.19539792224108968,
-        "events": 1
-      },
-      {
-        "a": "0xb1e88adbea45304e18bf96346d97af1acb7a1e18",
-        "static": 0.19261559413414792,
-        "dynamic": 0,
-        "total": 0.19261559413414792,
-        "events": 1
-      },
-      {
-        "a": "0x5ff5d88d43aa9960fa0c8980ce2f97447bff1dab",
-        "static": 0.19045855454751143,
-        "dynamic": 0,
-        "total": 0.19045855454751143,
-        "events": 1
-      },
-      {
-        "a": "0x8cc7bd396894d64f00b8da1a6a372a619d278f9f",
-        "static": 0.18887462752923445,
-        "dynamic": 0,
-        "total": 0.18887462752923445,
-        "events": 1
-      },
-      {
-        "a": "0x0aa24f021f07a89065b02531c9501b9843441ff9",
-        "static": 0.18546044701674141,
-        "dynamic": 0,
-        "total": 0.18546044701674141,
-        "events": 1
-      },
-      {
-        "a": "0xed775c549107558e8c1288e38edf97d70636291b",
-        "static": 0.1814996895356051,
-        "dynamic": 0,
-        "total": 0.1814996895356051,
-        "events": 1
-      },
-      {
-        "a": "0x1e9e352fbf0c443020e7ed1f6fdf038899b7afa8",
-        "static": 0.18140085687431018,
-        "dynamic": 0,
-        "total": 0.18140085687431018,
-        "events": 1
-      },
-      {
-        "a": "0xcca5814ef42b5c739a8c9d12af34e53f4b6f47a8",
-        "static": 0.18066540427005875,
-        "dynamic": 0,
-        "total": 0.18066540427005875,
-        "events": 1
-      },
-      {
-        "a": "0xa3fbd2223fe76e5c733266fc1942b52b3feb50b0",
-        "static": 0.17760107529211575,
-        "dynamic": 0,
-        "total": 0.17760107529211575,
-        "events": 1
-      },
-      {
-        "a": "0x5c15980b7565227642db1905196a76ce93bed693",
-        "static": 0.1771399240330152,
-        "dynamic": 0,
-        "total": 0.1771399240330152,
-        "events": 1
-      },
-      {
-        "a": "0x3b5061eee55a0c16906ef7e6e89b813328a027a1",
-        "static": 0.17665733508914377,
-        "dynamic": 0,
-        "total": 0.17665733508914377,
-        "events": 1
-      },
-      {
-        "a": "0xb9c5a4fae67c0c7c6f0c872d982ef72a19998046",
-        "static": 0.17558435566861524,
-        "dynamic": 0,
-        "total": 0.17558435566861524,
-        "events": 1
-      },
-      {
-        "a": "0x4ee974e809258818c902656019b9df2cad030730",
-        "static": 0.17296457089442213,
-        "dynamic": 0,
-        "total": 0.17296457089442213,
-        "events": 1
-      },
-      {
-        "a": "0xa02bcd99958acb42ae2f8c942118c67b93b16ee1",
-        "static": 0.17108810056644677,
-        "dynamic": 0,
-        "total": 0.17108810056644677,
-        "events": 1
-      },
-      {
-        "a": "0x4ef719ecb9e34f2ef3e29ae551c5751489eff678",
-        "static": 0.17007645219178416,
-        "dynamic": 0,
-        "total": 0.17007645219178416,
-        "events": 1
-      },
-      {
-        "a": "0x3cd7824ba4859acc0f9606212206d406ec2ca2bd",
-        "static": 0.1645986742809613,
-        "dynamic": 0,
-        "total": 0.1645986742809613,
-        "events": 1
-      },
-      {
-        "a": "0xa401d9e19ec4d045ced7114a518336f0ff1735d8",
-        "static": 0.16323439506488052,
-        "dynamic": 0,
-        "total": 0.16323439506488052,
-        "events": 1
-      },
-      {
-        "a": "0x33529268fc08463980d903980c9aab420f9c2b6a",
-        "static": 0.16195625667148952,
-        "dynamic": 0,
-        "total": 0.16195625667148952,
-        "events": 1
-      },
-      {
-        "a": "0x3e4c684d0fce63f99a825c41c332aaf28caa8ac4",
-        "static": 0.1608980071759578,
-        "dynamic": 0,
-        "total": 0.1608980071759578,
-        "events": 1
-      },
-      {
-        "a": "0xa11aa00b96dd376a71e740d90820459f00dfb51b",
-        "static": 0.1608980071759578,
-        "dynamic": 0,
-        "total": 0.1608980071759578,
-        "events": 1
-      },
-      {
-        "a": "0x34391f0fe4a8887c0ff2d350170b0d350d7c923f",
-        "static": 0.1608980071759578,
-        "dynamic": 0,
-        "total": 0.1608980071759578,
-        "events": 1
-      },
-      {
-        "a": "0xe51ce30437f60e7bbbea261260312ed3c9cc713d",
-        "static": 0.1602903547045222,
-        "dynamic": 0,
-        "total": 0.1602903547045222,
-        "events": 1
-      },
-      {
-        "a": "0xc0f0cda369c6e207a44620acda4cde43ca497751",
-        "static": 0.15960580377365421,
-        "dynamic": 0,
-        "total": 0.15960580377365421,
-        "events": 1
-      },
-      {
-        "a": "0x9e3fafb742428558120bf9819bf2cfe3eaa6cdcd",
-        "static": 0.1592208989371402,
-        "dynamic": 0,
-        "total": 0.1592208989371402,
-        "events": 1
-      },
-      {
-        "a": "0xbfbf2ccc3b33f3e5161873a593589f37a61f035b",
-        "static": 0.15865188876664296,
-        "dynamic": 0,
-        "total": 0.15865188876664296,
-        "events": 1
-      },
-      {
-        "a": "0x96f1f1dc153ae93658fdc03f9e52d9bfac7bdaad",
-        "static": 0.1559,
-        "dynamic": 0,
-        "total": 0.1559,
-        "events": 1
-      },
-      {
-        "a": "0x258191241735920324abdafac2a521d124f0992e",
-        "static": 0.15526085640964057,
-        "dynamic": 0,
-        "total": 0.15526085640964057,
-        "events": 1
-      },
-      {
-        "a": "0x2387bec2c534dd722f946be58a185d016d69a35c",
-        "static": 0.1541330499677553,
-        "dynamic": 0,
-        "total": 0.1541330499677553,
-        "events": 1
-      },
-      {
-        "a": "0xe3c3412d2aeffa9581f530db48fb7543f03c14ca",
-        "static": 0.15277438201808882,
-        "dynamic": 0,
-        "total": 0.15277438201808882,
-        "events": 1
-      },
-      {
-        "a": "0x116d033a03222f1e23981534db87c98b100bf14e",
-        "static": 0.15210090351078714,
-        "dynamic": 0,
-        "total": 0.15210090351078714,
-        "events": 1
-      },
-      {
-        "a": "0xd121da75691d14ec80f8fc0c10ce6b1e021deeb4",
-        "static": 0.15097854946619102,
-        "dynamic": 0,
-        "total": 0.15097854946619102,
-        "events": 1
-      },
-      {
-        "a": "0x545a14a93a2d40aa9805c816cc1da42626a6ed16",
-        "static": 0.15055663680740877,
-        "dynamic": 0,
-        "total": 0.15055663680740877,
-        "events": 1
-      },
-      {
-        "a": "0x0a71b05222bae1a091b05575fda3f17617b1fb4a",
-        "static": 0.15,
-        "dynamic": 0,
-        "total": 0.15,
-        "events": 1
-      },
-      {
-        "a": "0x5d0ecfdf0e7040a55ceaeb434e084a605672db3b",
-        "static": 0.14999121047370648,
-        "dynamic": 0,
-        "total": 0.14999121047370648,
-        "events": 1
-      },
-      {
-        "a": "0xfa27285ce2eb0ad8f58cca3ecc7d74df2f39edcf",
-        "static": 0.1497043114411261,
-        "dynamic": 0,
-        "total": 0.1497043114411261,
-        "events": 1
-      },
-      {
-        "a": "0xbf2cc200f5ca53fe334f9c34abf783e022132e36",
-        "static": 0.1486204108252485,
-        "dynamic": 0,
-        "total": 0.1486204108252485,
-        "events": 1
-      },
-      {
-        "a": "0xc4d4096f3415ff687dc34e2c88ba604d6fd04548",
-        "static": 0.14834660226119223,
-        "dynamic": 0,
-        "total": 0.14834660226119223,
-        "events": 1
-      },
-      {
-        "a": "0x6036242057510493960853dfc658243d66b87a07",
-        "static": 0.14599269410592255,
-        "dynamic": 0,
-        "total": 0.14599269410592255,
-        "events": 1
-      },
-      {
-        "a": "0x89f34569c37bf67e1a499dc1c7b8abd7d7a7c332",
-        "static": 0.14356185462702495,
-        "dynamic": 0,
-        "total": 0.14356185462702495,
-        "events": 1
-      },
-      {
-        "a": "0x8ca3b2a3764e5af28e857a6429b7edce70a43f3a",
-        "static": 0.1429223963401817,
-        "dynamic": 0,
-        "total": 0.1429223963401817,
-        "events": 1
-      },
-      {
-        "a": "0x94b1ae9e9df3f3b2ad748970812c1327b59c3ad0",
-        "static": 0.1425229967668475,
-        "dynamic": 0,
-        "total": 0.1425229967668475,
-        "events": 1
-      },
-      {
-        "a": "0x40dc129b4cd7bacf3b6ae8c4713ab1b7e5669d3a",
-        "static": 0.14242405555702703,
-        "dynamic": 0,
-        "total": 0.14242405555702703,
-        "events": 1
-      },
-      {
-        "a": "0x33dc57a5db16745adf64a24bfc31d93188f258ae",
-        "static": 0.13971439308960176,
-        "dynamic": 0,
-        "total": 0.13971439308960176,
-        "events": 1
-      },
-      {
-        "a": "0x0a57510d97fef7c7edae01b98fea8763cfcd15e6",
-        "static": 0.13962594629716682,
-        "dynamic": 0,
-        "total": 0.13962594629716682,
-        "events": 1
-      },
-      {
-        "a": "0x3c620350bcf6bb3692784bdd562c12b68471f6b8",
-        "static": 0.13941592518400386,
-        "dynamic": 0,
-        "total": 0.13941592518400386,
-        "events": 1
-      },
-      {
-        "a": "0x2f728d79f64c784d2355442f53332e7fd3475af8",
-        "static": 0.1393794456724996,
-        "dynamic": 0,
-        "total": 0.1393794456724996,
-        "events": 1
-      },
-      {
-        "a": "0x4daaf3b36e0379c15a8fa35688f97b953cc8db8f",
-        "static": 0.13672077489320328,
-        "dynamic": 0,
-        "total": 0.13672077489320328,
-        "events": 1
-      },
-      {
-        "a": "0xd33ed9e5fc51cf89f0ba8f8bd3450dda2651bf3a",
-        "static": 0.1327833728021563,
-        "dynamic": 0,
-        "total": 0.1327833728021563,
-        "events": 1
-      },
-      {
-        "a": "0xbab69431c5fb67ab0240f68b816240775fddfa4f",
-        "static": 0.13244937477686328,
-        "dynamic": 0,
-        "total": 0.13244937477686328,
-        "events": 1
-      },
-      {
-        "a": "0x3031a1c5915c6354473eb4332ba28b0b915db3ea",
-        "static": 0.13207473333606767,
-        "dynamic": 0,
-        "total": 0.13207473333606767,
-        "events": 1
-      },
-      {
-        "a": "0x35c0eab1a176ffceb153eae903427401716e5302",
-        "static": 0.13057597298531864,
-        "dynamic": 0,
-        "total": 0.13057597298531864,
-        "events": 1
-      },
-      {
-        "a": "0x30f816c51855ceb0e87649b62ec87452691ccfa6",
-        "static": 0.13023007543462117,
-        "dynamic": 0,
-        "total": 0.13023007543462117,
-        "events": 1
-      },
-      {
-        "a": "0x22e2f46d688d1ad77e839c73190f4e1807ce3da3",
-        "static": 0.129440845095262,
-        "dynamic": 0,
-        "total": 0.129440845095262,
-        "events": 1
-      },
-      {
-        "a": "0x774a5e99ae829bd85db81f298022bc145a82fa3f",
-        "static": 0.12786261368887822,
-        "dynamic": 0,
-        "total": 0.12786261368887822,
-        "events": 1
-      },
-      {
-        "a": "0x68e77a381860a1ce213a3370dd0dc61a89d99130",
-        "static": 0.1274838458337512,
-        "dynamic": 0,
-        "total": 0.1274838458337512,
-        "events": 1
-      },
-      {
-        "a": "0xb4c0c28f760c18fca17133487a47e56a4d7f72a0",
-        "static": 0.12658399124182135,
-        "dynamic": 0,
-        "total": 0.12658399124182135,
-        "events": 1
-      },
-      {
-        "a": "0xf61e4e9c3bf6202073e43199cbb512f65be165ab",
-        "static": 0.12436217799926706,
-        "dynamic": 0,
-        "total": 0.12436217799926706,
-        "events": 1
-      },
-      {
-        "a": "0x15b702f7610065728df2cb5a946b92aeaf5134c7",
-        "static": 0.1237729776239698,
-        "dynamic": 0,
-        "total": 0.1237729776239698,
-        "events": 1
-      },
-      {
-        "a": "0x5fd6191277380d26d1f65cc6727771a2bdeda670",
-        "static": 0.12342709149471925,
-        "dynamic": 0,
-        "total": 0.12342709149471925,
-        "events": 1
-      },
-      {
-        "a": "0x2e56eba3c4be2a20db0ce85210f079bd0997b36c",
-        "static": 0.12335734139610761,
-        "dynamic": 0,
-        "total": 0.12335734139610761,
-        "events": 1
-      },
-      {
-        "a": "0x094910f0b496b490fcf926bf1f563f3e3f4df6db",
-        "static": 0.12300086110872871,
-        "dynamic": 0,
-        "total": 0.12300086110872871,
-        "events": 1
-      },
-      {
-        "a": "0xb4646497dd724958a5938c05672f20bf1e96c6f5",
-        "static": 0.12232013339916208,
-        "dynamic": 0,
-        "total": 0.12232013339916208,
-        "events": 1
-      },
-      {
-        "a": "0x336f7a6a10ec0aed3bc72b47539f6b20e1b82e35",
-        "static": 0.11884072254883883,
-        "dynamic": 0,
-        "total": 0.11884072254883883,
-        "events": 1
-      },
-      {
-        "a": "0x250350a68f567f9ab571b1a30c2bc9c3537ce135",
-        "static": 0.11737379151298005,
-        "dynamic": 0,
-        "total": 0.11737379151298005,
-        "events": 1
-      },
-      {
-        "a": "0x86c6377f03d33b6141c5deba9929fe517c9b28ce",
-        "static": 0.1171826363743449,
-        "dynamic": 0,
-        "total": 0.1171826363743449,
-        "events": 1
-      },
-      {
-        "a": "0xa88cdca58e78eee5707a8cb8c1a1e6c555995736",
-        "static": 0.11557763346890756,
-        "dynamic": 0,
-        "total": 0.11557763346890756,
-        "events": 1
-      },
-      {
-        "a": "0x1cc1ea2671c1d38033f9dd76c6c048cb8b373340",
-        "static": 0.11538965713145559,
-        "dynamic": 0,
-        "total": 0.11538965713145559,
-        "events": 1
-      },
-      {
-        "a": "0x6cfbe60a4657da1615bbed4fa5a7305ca5ba0f08",
-        "static": 0.11321785351634264,
-        "dynamic": 0,
-        "total": 0.11321785351634264,
-        "events": 1
-      },
-      {
-        "a": "0x9648789b6b8de9ba6cc72b5fee5867798e1abb43",
-        "static": 0.11306911158050373,
-        "dynamic": 0,
-        "total": 0.11306911158050373,
-        "events": 1
-      },
-      {
-        "a": "0xb0e444be0b266b9cd752f2786facee4d9fc40909",
-        "static": 0.11264089269913638,
-        "dynamic": 0,
-        "total": 0.11264089269913638,
-        "events": 1
-      },
-      {
-        "a": "0x0cb0cddc88a93adad890582d5a6482839423375a",
-        "static": 0.11252770970171895,
-        "dynamic": 0,
-        "total": 0.11252770970171895,
-        "events": 1
-      },
-      {
-        "a": "0xc0f37c909cc43d10bd1dbaaa531fb08334f78e07",
-        "static": 0.11133913130384256,
-        "dynamic": 0,
-        "total": 0.11133913130384256,
-        "events": 1
-      },
-      {
-        "a": "0xda18af312c3858d418f367b29c28ed05e8c12297",
-        "static": 0.11042583613922972,
-        "dynamic": 0,
-        "total": 0.11042583613922972,
-        "events": 1
-      },
-      {
-        "a": "0x4528da7d83e67c4a9a25dc53433637c98e7a9f8f",
-        "static": 0.11003904760578376,
-        "dynamic": 0,
-        "total": 0.11003904760578376,
-        "events": 1
-      },
-      {
-        "a": "0xcd5e538fca8dfc0e7d66166f5a2c5c5527b97963",
-        "static": 0.10975808785239412,
-        "dynamic": 0,
-        "total": 0.10975808785239412,
-        "events": 1
-      },
-      {
-        "a": "0x83d6dad0037bc79554a556cdf2fbc2e8f899349a",
-        "static": 0.1094392209258608,
-        "dynamic": 0,
-        "total": 0.1094392209258608,
-        "events": 1
-      },
-      {
-        "a": "0x9399edb4f42249e49678133c40dce063c9a74e98",
-        "static": 0.10918853589179525,
-        "dynamic": 0,
-        "total": 0.10918853589179525,
-        "events": 1
-      },
-      {
-        "a": "0xf6627cd913a57239cccdb8dd7cc077fabedcdfa0",
-        "static": 0.10650655662700874,
-        "dynamic": 0,
-        "total": 0.10650655662700874,
-        "events": 1
-      },
-      {
-        "a": "0x19323897640f508652f7a7f8353cc8186d8feadf",
-        "static": 0.10647286697814573,
-        "dynamic": 0,
-        "total": 0.10647286697814573,
-        "events": 1
-      },
-      {
-        "a": "0xf18ddf2c435db3f2ad617ebc636ed5ae6509dfed",
-        "static": 0.10625898987062023,
-        "dynamic": 0,
-        "total": 0.10625898987062023,
-        "events": 1
-      },
-      {
-        "a": "0x93511ec5c5b1420bde348ed7c30641907b667937",
-        "static": 0.10596604918064537,
-        "dynamic": 0,
-        "total": 0.10596604918064537,
-        "events": 1
-      },
-      {
-        "a": "0x19ce711ef373041ad5f13bfd9c9d643d51a84be1",
-        "static": 0.10587861723236885,
-        "dynamic": 0,
-        "total": 0.10587861723236885,
-        "events": 1
-      },
-      {
-        "a": "0xafaf4eb7a8e3eb94e7e73448bf951fb194cfd7e9",
-        "static": 0.10537997522620375,
-        "dynamic": 0,
-        "total": 0.10537997522620375,
-        "events": 1
-      },
-      {
-        "a": "0x87a55202379778b5cfb5003208176fbd44946e1b",
-        "static": 0.10533537039716262,
-        "dynamic": 0,
-        "total": 0.10533537039716262,
-        "events": 1
-      },
-      {
-        "a": "0x41a7e18ffa0d3e3a7bdc46562cbac08480f21895",
-        "static": 0.10483292797978093,
-        "dynamic": 0,
-        "total": 0.10483292797978093,
-        "events": 1
-      },
-      {
-        "a": "0x93f59669cfed4a52ec60844dd247714956240e03",
-        "static": 0.10461540607508861,
-        "dynamic": 0,
-        "total": 0.10461540607508861,
-        "events": 1
-      },
-      {
-        "a": "0x343b4d298e3d08751228ea620a2534035e76bd91",
-        "static": 0.1033548352563543,
-        "dynamic": 0,
-        "total": 0.1033548352563543,
-        "events": 1
-      },
-      {
-        "a": "0x266840c8738b35f02e1e9e97389c963fa10fa1d8",
-        "static": 0.10315803226951882,
-        "dynamic": 0,
-        "total": 0.10315803226951882,
-        "events": 1
-      },
-      {
-        "a": "0x69f30f3d4450a4d565974d49749410149c8d0669",
-        "static": 0.10215477453796662,
-        "dynamic": 0,
-        "total": 0.10215477453796662,
-        "events": 1
-      },
-      {
-        "a": "0x40b5cda71c65554e8b7ebcbd10104947a1da7cdb",
-        "static": 0.10190702615396141,
-        "dynamic": 0,
-        "total": 0.10190702615396141,
-        "events": 1
-      },
-      {
-        "a": "0xe27cd92d0c4f0bd33f223cc21ddda99ec87b3675",
-        "static": 0.10127687645559136,
-        "dynamic": 0,
-        "total": 0.10127687645559136,
-        "events": 1
-      },
-      {
-        "a": "0xa57812cd38f7a884e9e161d072dd2bec4fa57582",
-        "static": 0.10095955234884584,
-        "dynamic": 0,
-        "total": 0.10095955234884584,
-        "events": 1
-      },
-      {
-        "a": "0xfa7cb2729afc321ab2b65bca1c816af024419252",
-        "static": 0.10066231324257607,
-        "dynamic": 0,
-        "total": 0.10066231324257607,
-        "events": 1
-      },
-      {
-        "a": "0x4d26a9e456bd39ae34d44a23c8765fbca1902a54",
-        "static": 0.10047022374191421,
-        "dynamic": 0,
-        "total": 0.10047022374191421,
-        "events": 1
-      },
-      {
-        "a": "0x2de6ae0813f669d4f85a04775830b9ecbd5beab5",
-        "static": 0.09972695111476436,
-        "dynamic": 0,
-        "total": 0.09972695111476436,
-        "events": 1
-      },
-      {
-        "a": "0x9f32d7f8196c8bf8a3202cb401ad5d3bc305203e",
-        "static": 0.09929748273318605,
-        "dynamic": 0,
-        "total": 0.09929748273318605,
-        "events": 1
-      },
-      {
-        "a": "0x0390e9547d462ff27f285dd27f6ece16777adbce",
-        "static": 0.098963406614394,
-        "dynamic": 0,
-        "total": 0.098963406614394,
-        "events": 1
-      },
-      {
-        "a": "0xfa5ac208c918de1253066de9a2eb5698ee2e4f30",
-        "static": 0.09851179481339188,
-        "dynamic": 0,
-        "total": 0.09851179481339188,
-        "events": 1
-      },
-      {
-        "a": "0x3726c81ef13234b0c4f46eed156f15ed7eb7860a",
-        "static": 0.09836409787717877,
-        "dynamic": 0,
-        "total": 0.09836409787717877,
-        "events": 1
-      },
-      {
-        "a": "0x6a4bde1b1925f2ce6f4d87fc1970ceb3489f8adf",
-        "static": 0.09820005962393111,
-        "dynamic": 0,
-        "total": 0.09820005962393111,
-        "events": 1
-      },
-      {
-        "a": "0x3969b7f983d4b37c7faaf0f5229f7c1d18396f56",
-        "static": 0.09818336419904361,
-        "dynamic": 0,
-        "total": 0.09818336419904361,
-        "events": 1
-      },
-      {
-        "a": "0x38495b238b147c2bbab57aad3425eef7aa399cf3",
-        "static": 0.09744036645378046,
-        "dynamic": 0,
-        "total": 0.09744036645378046,
-        "events": 1
-      },
-      {
-        "a": "0x21e74e82b2ec5e64fcf768a778532345363bf681",
-        "static": 0.09675024264870409,
-        "dynamic": 0,
-        "total": 0.09675024264870409,
-        "events": 1
-      },
-      {
-        "a": "0xfa8826292d7b791df8581446af8726edacec819b",
-        "static": 0.09636872281661954,
-        "dynamic": 0,
-        "total": 0.09636872281661954,
-        "events": 1
-      },
-      {
-        "a": "0xa32ce48d6535ee908859760b39f8af6aff29a7de",
-        "static": 0.0962,
-        "dynamic": 0,
-        "total": 0.0962,
-        "events": 1
-      },
-      {
-        "a": "0x55935af39d94ab17a3d9e748be907bba4fd3d304",
-        "static": 0.09557172747456162,
-        "dynamic": 0,
-        "total": 0.09557172747456162,
-        "events": 1
-      },
-      {
-        "a": "0x52fb82566e9319215fac33e5c6c537da271f8b9c",
-        "static": 0.095571586466015,
-        "dynamic": 0,
-        "total": 0.095571586466015,
-        "events": 1
-      },
-      {
-        "a": "0xa37e83c942090f82e0a0098aa52cb1e6c5a4ea2c",
-        "static": 0.09496845946562683,
-        "dynamic": 0,
-        "total": 0.09496845946562683,
-        "events": 1
-      },
-      {
-        "a": "0x235f1252bbb59c51d57e122efa62b83ce2570582",
-        "static": 0.09477959992790484,
-        "dynamic": 0,
-        "total": 0.09477959992790484,
-        "events": 1
-      },
-      {
-        "a": "0x6eef49874403078555bc139d2da404748c41e510",
-        "static": 0.09469020805568756,
-        "dynamic": 0,
-        "total": 0.09469020805568756,
-        "events": 1
-      },
-      {
-        "a": "0xccf7396e7807c4616db1b1b7532848e72b87d141",
-        "static": 0.0946,
-        "dynamic": 0,
-        "total": 0.0946,
-        "events": 1
-      },
-      {
-        "a": "0xf48b82b01f1193210a48cc4c2f16746c186d85d4",
-        "static": 0.09384461269406494,
-        "dynamic": 0,
-        "total": 0.09384461269406494,
-        "events": 1
-      },
-      {
-        "a": "0x75ddbf068b04355115143bff0542ea195ea80cf3",
-        "static": 0.09352458765338517,
-        "dynamic": 0,
-        "total": 0.09352458765338517,
-        "events": 1
-      },
-      {
-        "a": "0x23557d25bcc3c8a344cc1162fe1665d2ae102abf",
-        "static": 0.09320885742663029,
-        "dynamic": 0,
-        "total": 0.09320885742663029,
-        "events": 1
-      },
-      {
-        "a": "0xee6ba0cc7271a98cc3b9b0aea382e16b5dd2a0d3",
-        "static": 0.0931428712436056,
-        "dynamic": 0,
-        "total": 0.0931428712436056,
-        "events": 1
-      },
-      {
-        "a": "0x6b86cc1c0f754444e202580d586b9aaabc97800c",
-        "static": 0.09273022350837071,
-        "dynamic": 0,
-        "total": 0.09273022350837071,
-        "events": 1
-      },
-      {
-        "a": "0xd3dec2f15a6cb16a56a4518b3e5d0e5569d2f364",
-        "static": 0.0913,
-        "dynamic": 0,
-        "total": 0.0913,
-        "events": 1
-      },
-      {
-        "a": "0x78d26913d8c2a17be22cc66d0c37c72049f14c03",
-        "static": 0.09018196580676445,
-        "dynamic": 0,
-        "total": 0.09018196580676445,
-        "events": 1
-      },
-      {
-        "a": "0x7da0ea0bf2d27126eacaa824dedab03016ddb6d5",
-        "static": 0.08990564180754264,
-        "dynamic": 0,
-        "total": 0.08990564180754264,
-        "events": 1
-      },
-      {
-        "a": "0x951f204c348d1e8979b7da511e24dfa559e377c8",
-        "static": 0.08982980719545959,
-        "dynamic": 0,
-        "total": 0.08982980719545959,
-        "events": 1
-      },
-      {
-        "a": "0x0a37780baee67829737ca0c40a4d3fea06cb1894",
-        "static": 0.08945884158589908,
-        "dynamic": 0,
-        "total": 0.08945884158589908,
-        "events": 1
-      },
-      {
-        "a": "0xefcc9b28e2b87fe0a8bbac57a5da73b5aa5c34eb",
-        "static": 0.08918625413745054,
-        "dynamic": 0,
-        "total": 0.08918625413745054,
-        "events": 1
-      },
-      {
-        "a": "0x5d4d595b72cc8e4fcd6e5627317868971aa4d688",
-        "static": 0.08861924291290979,
-        "dynamic": 0,
-        "total": 0.08861924291290979,
-        "events": 1
-      },
-      {
-        "a": "0x89a15b275259b1a3e1b5749358e94621fafe41d2",
-        "static": 0.08845822127971988,
-        "dynamic": 0,
-        "total": 0.08845822127971988,
-        "events": 1
-      },
-      {
-        "a": "0x54dabf1524f4a424b8fb5206c0bd00dc037db51d",
-        "static": 0.08827750668380292,
-        "dynamic": 0,
-        "total": 0.08827750668380292,
-        "events": 1
-      },
-      {
-        "a": "0x5892477743aaa19b31dd65bd3568501b38e441dc",
-        "static": 0.08819804029648397,
-        "dynamic": 0,
-        "total": 0.08819804029648397,
+        "total": 0.3515,
         "events": 1
       }
     ],
     "top": [
       {
+        "a": "0x49fd6e9944aee371c5f86ed8fac5a0255e78dd42",
+        "static": 2.583959781176295,
+        "dynamic": 0,
+        "total": 2.583959781176295,
+        "events": 1
+      },
+      {
+        "a": "0x4034756ac79aa43669eb2211e99e0d32c643f0fc",
+        "static": 2.4637164567508054,
+        "dynamic": 0,
+        "total": 2.4637164567508054,
+        "events": 1
+      },
+      {
+        "a": "0xdadcd0f5d759db1d4cef2ccd4946dded37bae0db",
+        "static": 1.6155474373771508,
+        "dynamic": 0,
+        "total": 1.6155474373771508,
+        "events": 1
+      },
+      {
+        "a": "0x147c5b591268ac9744208097eaaa460157df6af3",
+        "static": 1.4486741212796634,
+        "dynamic": 0,
+        "total": 1.4486741212796634,
+        "events": 1
+      },
+      {
+        "a": "0xe90f487c00afc41f1125dd627513fb9054d120f2",
+        "static": 1.40020858215483,
+        "dynamic": 0,
+        "total": 1.40020858215483,
+        "events": 1
+      },
+      {
+        "a": "0x87cf17df8cc70a3a31cdca1e7bb2af5e2cdd29e9",
+        "static": 1.1073404302542411,
+        "dynamic": 0,
+        "total": 1.1073404302542411,
+        "events": 1
+      },
+      {
+        "a": "0x922d01d7b5692f06f507bb293f6d4cb6850d84a1",
+        "static": 1.0280254818170915,
+        "dynamic": 0,
+        "total": 1.0280254818170915,
+        "events": 1
+      },
+      {
+        "a": "0x32462cee7ac19bfb18bf3b1557667ce187dc474e",
+        "static": 0.986187965569062,
+        "dynamic": 0,
+        "total": 0.986187965569062,
+        "events": 1
+      },
+      {
+        "a": "0x958fb4e8ac8610ff3fa206c3c43eeb27e30427d4",
+        "static": 0.9675425737427795,
+        "dynamic": 0,
+        "total": 0.9675425737427795,
+        "events": 1
+      },
+      {
+        "a": "0xcbd7ad4ebc833ec3316959878dc997ceee1b19e9",
+        "static": 0.882079761832354,
+        "dynamic": 0,
+        "total": 0.882079761832354,
+        "events": 1
+      },
+      {
+        "a": "0x26e1d8dc3774dc117c5e1d646cf1e872f93d2b55",
+        "static": 0.8600914093765645,
+        "dynamic": 0,
+        "total": 0.8600914093765645,
+        "events": 1
+      },
+      {
+        "a": "0x74524e3a5961d001fd85921103c0794bee66eb4e",
+        "static": 0.8422875556100856,
+        "dynamic": 0,
+        "total": 0.8422875556100856,
+        "events": 1
+      },
+      {
+        "a": "0x9a1f3ad753357d0d6c69d0a6489187c4fd7dc0ec",
+        "static": 0.8222644823180352,
+        "dynamic": 0,
+        "total": 0.8222644823180352,
+        "events": 1
+      },
+      {
         "a": "0x84f6e2d3e446265994127d95f2ed7259196c22f1",
         "static": 0.7925066353073049,
         "dynamic": 0,
         "total": 0.7925066353073049,
+        "events": 1
+      },
+      {
+        "a": "0x9dcdfdfb1f238ca206b66d9b36522c9a94ee8cdc",
+        "static": 0.7914164851835778,
+        "dynamic": 0,
+        "total": 0.7914164851835778,
+        "events": 1
+      },
+      {
+        "a": "0xb108656f76dd6c120576024cc6baa80e74bc3949",
+        "static": 0.7890488988953108,
+        "dynamic": 0,
+        "total": 0.7890488988953108,
         "events": 1
       },
       {
@@ -5967,10 +6072,87 @@
         "events": 1
       },
       {
+        "a": "0x25c3f047be5cdfb6efa103e390aead6d65bd45dc",
+        "static": 0.738395619535484,
+        "dynamic": 0,
+        "total": 0.738395619535484,
+        "events": 1
+      },
+      {
+        "a": "0x351e794edba3bf4e6ba386ae15ce0c1c599275dc",
+        "static": 0.7329136397534629,
+        "dynamic": 0,
+        "total": 0.7329136397534629,
+        "events": 1
+      },
+      {
+        "a": "0x3e282a0b8bdf00874d7295a7955e3717512d06da",
+        "static": 0.7307113546005755,
+        "dynamic": 0,
+        "total": 0.7307113546005755,
+        "events": 1
+      },
+      {
+        "a": "0xa5752f5b816c2f03b8882e006ab32ec050063c44",
+        "static": 0.730242205439803,
+        "dynamic": 0,
+        "total": 0.730242205439803,
+        "events": 1
+      },
+      {
+        "a": "0x5db405fa169980ca474cc06f3bca8dedf05b8f48",
+        "static": 0.7294871535445295,
+        "dynamic": 0,
+        "total": 0.7294871535445295,
+        "events": 1
+      },
+      {
+        "a": "0x1d9ace169b9ee03e2f97f7d9b934a70221450c2f",
+        "static": 0.7156165660038571,
+        "dynamic": 0,
+        "total": 0.7156165660038571,
+        "events": 1
+      },
+      {
+        "a": "0x7b62f3af25ff796d0c6d4f2ca284691c8960bdf0",
+        "static": 0.694949734738033,
+        "dynamic": 0,
+        "total": 0.694949734738033,
+        "events": 1
+      },
+      {
+        "a": "0x9c0380a3f51936371a87e507db784d7ebe2ac6f9",
+        "static": 0.6919524544061295,
+        "dynamic": 0,
+        "total": 0.6919524544061295,
+        "events": 1
+      },
+      {
+        "a": "0x5505d382bf5d705c5d3ec0cbfc17a3dde394b322",
+        "static": 0.6848905220787178,
+        "dynamic": 0,
+        "total": 0.6848905220787178,
+        "events": 1
+      },
+      {
+        "a": "0x77cab99fefe7f7bada26963f3c8e7ff66545c2b7",
+        "static": 0.6839953836400977,
+        "dynamic": 0,
+        "total": 0.6839953836400977,
+        "events": 1
+      },
+      {
         "a": "0xd9a06f685b8caa74502b4e9bdd41c317e3fe8e56",
         "static": 0.6611651248269748,
         "dynamic": 0,
         "total": 0.6611651248269748,
+        "events": 1
+      },
+      {
+        "a": "0xe7d8ff24cd43eb6b516f9566e4d64586dca1bc26",
+        "static": 0.6401592857821564,
+        "dynamic": 0,
+        "total": 0.6401592857821564,
         "events": 1
       },
       {
@@ -5981,10 +6163,171 @@
         "events": 1
       },
       {
+        "a": "0x28c5ddb3798c1394a6fecfdc7c93e303e7e07e30",
+        "static": 0.6236419347862321,
+        "dynamic": 0,
+        "total": 0.6236419347862321,
+        "events": 1
+      },
+      {
+        "a": "0x5d85938b9f6295b4f8c4a8adba259b41f9a1f3d5",
+        "static": 0.6216945827394065,
+        "dynamic": 0,
+        "total": 0.6216945827394065,
+        "events": 1
+      },
+      {
+        "a": "0x2e4d4527b4512d5d8491c80bbc8e864ab60e461b",
+        "static": 0.620019992207609,
+        "dynamic": 0,
+        "total": 0.620019992207609,
+        "events": 1
+      },
+      {
+        "a": "0x256122807376a43af7ea551de8be84dfc4e99ad5",
+        "static": 0.6170799151465994,
+        "dynamic": 0,
+        "total": 0.6170799151465994,
+        "events": 1
+      },
+      {
+        "a": "0x44d6abc3cef25e1f377445b98136eaa8a88a47c2",
+        "static": 0.6098426183690375,
+        "dynamic": 0,
+        "total": 0.6098426183690375,
+        "events": 1
+      },
+      {
+        "a": "0xc5c74705eebcb1ddbf600155c998c9c515d534a3",
+        "static": 0.6097310877662981,
+        "dynamic": 0,
+        "total": 0.6097310877662981,
+        "events": 1
+      },
+      {
+        "a": "0xb723b12b0dc692bc8f65562f02b5c51b65af89b5",
+        "static": 0.6075709808473596,
+        "dynamic": 0,
+        "total": 0.6075709808473596,
+        "events": 1
+      },
+      {
+        "a": "0x582d82e5834bd1069e0d30d9812de9b5caf557a5",
+        "static": 0.5998036033887257,
+        "dynamic": 0,
+        "total": 0.5998036033887257,
+        "events": 1
+      },
+      {
+        "a": "0xfac13125fadb8d006b2a681382e997bc909e2d1d",
+        "static": 0.597402005100373,
+        "dynamic": 0,
+        "total": 0.597402005100373,
+        "events": 1
+      },
+      {
+        "a": "0xe547918e4eaaf22838033d7ffe8bab84ba9df691",
+        "static": 0.5927706577950327,
+        "dynamic": 0,
+        "total": 0.5927706577950327,
+        "events": 1
+      },
+      {
+        "a": "0xe40fed4bd48072faa033cedf119a3998dcc5f7db",
+        "static": 0.5906365932252734,
+        "dynamic": 0,
+        "total": 0.5906365932252734,
+        "events": 1
+      },
+      {
+        "a": "0x66b760b3ceab81db88bcf3c0f542c5e6f72cf57c",
+        "static": 0.5848733943135227,
+        "dynamic": 0,
+        "total": 0.5848733943135227,
+        "events": 1
+      },
+      {
+        "a": "0x4bee04d8db61152d1fc8892228937fe7c2306d2a",
+        "static": 0.5828063141037172,
+        "dynamic": 0,
+        "total": 0.5828063141037172,
+        "events": 1
+      },
+      {
+        "a": "0x581647b265ebc10cb1fdea9e994cf26c2eaac44a",
+        "static": 0.5819118135374048,
+        "dynamic": 0,
+        "total": 0.5819118135374048,
+        "events": 1
+      },
+      {
+        "a": "0xa96e0e1618010b61cc2b271d3bc10d1a098639c5",
+        "static": 0.581365504337457,
+        "dynamic": 0,
+        "total": 0.581365504337457,
+        "events": 1
+      },
+      {
+        "a": "0xd9250fd10ad844eb4f12d628849e16c9a9696395",
+        "static": 0.580669985833453,
+        "dynamic": 0,
+        "total": 0.580669985833453,
+        "events": 1
+      },
+      {
+        "a": "0x5d02fd67c093f7550c119289b5e34bc86f476b10",
+        "static": 0.577763822955474,
+        "dynamic": 0,
+        "total": 0.577763822955474,
+        "events": 1
+      },
+      {
+        "a": "0x49c25f2a783cefa80e393d7deccb7f99cce02fca",
+        "static": 0.5619911826662446,
+        "dynamic": 0,
+        "total": 0.5619911826662446,
+        "events": 1
+      },
+      {
+        "a": "0x31f92322e1cbc4191a818b5690bc8eb942bdcb59",
+        "static": 0.5581823127188394,
+        "dynamic": 0,
+        "total": 0.5581823127188394,
+        "events": 1
+      },
+      {
+        "a": "0x0b9d39478c80fdbd7ba15ddb25e7ed90ab210a68",
+        "static": 0.5569232605760426,
+        "dynamic": 0,
+        "total": 0.5569232605760426,
+        "events": 1
+      },
+      {
+        "a": "0xb37160b8b08689637f11e1599a22dea428053333",
+        "static": 0.5510334344859572,
+        "dynamic": 0,
+        "total": 0.5510334344859572,
+        "events": 1
+      },
+      {
+        "a": "0xa179fecc59b29e128b0abd64c1364e06703ae7ba",
+        "static": 0.5495234204660067,
+        "dynamic": 0,
+        "total": 0.5495234204660067,
+        "events": 1
+      },
+      {
         "a": "0x4829c52a055de67e33f7adce84a05062ae39c86f",
         "static": 0.5492109975413003,
         "dynamic": 0,
         "total": 0.5492109975413003,
+        "events": 1
+      },
+      {
+        "a": "0x09e64d99e50ef7f8100cfd7820e148ab3b67f531",
+        "static": 0.5377685278744848,
+        "dynamic": 0,
+        "total": 0.5377685278744848,
         "events": 1
       },
       {
@@ -6002,10 +6345,290 @@
         "events": 1
       },
       {
+        "a": "0x0f9301a01fca0dda9ead557b51bf76a3e845258b",
+        "static": 0.5270669890410775,
+        "dynamic": 0,
+        "total": 0.5270669890410775,
+        "events": 1
+      },
+      {
+        "a": "0x2e80094f82f35c8285d036a706076949d1fb29af",
+        "static": 0.5270669890410775,
+        "dynamic": 0,
+        "total": 0.5270669890410775,
+        "events": 1
+      },
+      {
+        "a": "0xdf0d6fc8d18d2e388212e204a71a4493295a125f",
+        "static": 0.5227260180550273,
+        "dynamic": 0,
+        "total": 0.5227260180550273,
+        "events": 1
+      },
+      {
+        "a": "0xd0f2d4aa294741d9b0ee87fc776951535b6ff621",
+        "static": 0.5204982270954049,
+        "dynamic": 0,
+        "total": 0.5204982270954049,
+        "events": 1
+      },
+      {
+        "a": "0xba0d5d30c450c6c1863f18624437bcde9c4fb17b",
+        "static": 0.5061903793197042,
+        "dynamic": 0,
+        "total": 0.5061903793197042,
+        "events": 1
+      },
+      {
         "a": "0x57693199bdd5c3d69a4bf9307cce482a2b04f5c2",
         "static": 0.501018776994355,
         "dynamic": 0,
         "total": 0.501018776994355,
+        "events": 1
+      },
+      {
+        "a": "0x4b7fbcfeb29148e6e999602944f8ee36dc4bc878",
+        "static": 0.4977663721182868,
+        "dynamic": 0,
+        "total": 0.4977663721182868,
+        "events": 1
+      },
+      {
+        "a": "0x4ac9b930c9ae3f1a9572b8a9f93f29914be0198d",
+        "static": 0.49190526622622127,
+        "dynamic": 0,
+        "total": 0.49190526622622127,
+        "events": 1
+      },
+      {
+        "a": "0xc157bfc128b1a745f635d2a27d93751df5ef3be1",
+        "static": 0.48804063786605,
+        "dynamic": 0,
+        "total": 0.48804063786605,
+        "events": 1
+      },
+      {
+        "a": "0x9f403113e8d4331393a26eba636dba0146d9371f",
+        "static": 0.4854566490306088,
+        "dynamic": 0,
+        "total": 0.4854566490306088,
+        "events": 1
+      },
+      {
+        "a": "0xefae8965fda5132911f58cf490e69946dff926ec",
+        "static": 0.47759926375413336,
+        "dynamic": 0,
+        "total": 0.47759926375413336,
+        "events": 1
+      },
+      {
+        "a": "0x818aa98bc192985383639b2a830b5f5eb805c78c",
+        "static": 0.4775023149283689,
+        "dynamic": 0,
+        "total": 0.4775023149283689,
+        "events": 1
+      },
+      {
+        "a": "0x77ee18d19a09abd325af70c3be387ebff1f113ac",
+        "static": 0.4694799403355676,
+        "dynamic": 0,
+        "total": 0.4694799403355676,
+        "events": 1
+      },
+      {
+        "a": "0x4b24a33ca75d8fa1b13b45d2704b7787ab1e21e2",
+        "static": 0.46620072964088766,
+        "dynamic": 0,
+        "total": 0.46620072964088766,
+        "events": 1
+      },
+      {
+        "a": "0xa95ba75b2042132e6afe91788d71e474caafeed5",
+        "static": 0.4642044907597336,
+        "dynamic": 0,
+        "total": 0.4642044907597336,
+        "events": 1
+      },
+      {
+        "a": "0xbc6d58d9951e25ba2bc866ff638414ca4926ac29",
+        "static": 0.46377858447073855,
+        "dynamic": 0,
+        "total": 0.46377858447073855,
+        "events": 1
+      },
+      {
+        "a": "0xbd7c6b94d738453df38f6c7e12f50111f6f8dad6",
+        "static": 0.4609016313663351,
+        "dynamic": 0,
+        "total": 0.4609016313663351,
+        "events": 1
+      },
+      {
+        "a": "0xd5fc5a5461d82181c5ab2753351fbf089e76bd72",
+        "static": 0.4607329756557911,
+        "dynamic": 0,
+        "total": 0.4607329756557911,
+        "events": 1
+      },
+      {
+        "a": "0x9f5aa461dacc0e3f9c941512c0a3bd45e50f2a1d",
+        "static": 0.45686239849584764,
+        "dynamic": 0,
+        "total": 0.45686239849584764,
+        "events": 1
+      },
+      {
+        "a": "0xfb04819972ae9d194b6d0cefb103cff272bba104",
+        "static": 0.4536839586176522,
+        "dynamic": 0,
+        "total": 0.4536839586176522,
+        "events": 1
+      },
+      {
+        "a": "0xab9947c78e65cc112186d92076331c880fd9b77d",
+        "static": 0.4530237031664339,
+        "dynamic": 0,
+        "total": 0.4530237031664339,
+        "events": 1
+      },
+      {
+        "a": "0xc84eacfa22876887ec76cc3a1f9b7e6ec8854c69",
+        "static": 0.45051442009268183,
+        "dynamic": 0,
+        "total": 0.45051442009268183,
+        "events": 1
+      },
+      {
+        "a": "0x41e6998591d876040882432de77baf0dddba039c",
+        "static": 0.45030288508521565,
+        "dynamic": 0,
+        "total": 0.45030288508521565,
+        "events": 1
+      },
+      {
+        "a": "0xbe4615d1966f6d54a5bbde2851d2dfbb6deec443",
+        "static": 0.4472280400269157,
+        "dynamic": 0,
+        "total": 0.4472280400269157,
+        "events": 1
+      },
+      {
+        "a": "0xc17ab7b0ee26af89cda75cd94268b6d75d6e6da2",
+        "static": 0.4438152235488016,
+        "dynamic": 0,
+        "total": 0.4438152235488016,
+        "events": 1
+      },
+      {
+        "a": "0xb4d2843a171ff8d3bc2e0d1ecd0476a1626af375",
+        "static": 0.44209868095678306,
+        "dynamic": 0,
+        "total": 0.44209868095678306,
+        "events": 1
+      },
+      {
+        "a": "0x7b63a3e4e1d396d4ad22e3d603f6db7156d5be60",
+        "static": 0.44132316922991527,
+        "dynamic": 0,
+        "total": 0.44132316922991527,
+        "events": 1
+      },
+      {
+        "a": "0x802d3376416c38bca80aeca67c59771355b82931",
+        "static": 0.43672390393193466,
+        "dynamic": 0,
+        "total": 0.43672390393193466,
+        "events": 1
+      },
+      {
+        "a": "0x1d1d8c5da405d683a5f7816cf1796deee0e86a4a",
+        "static": 0.4310855646228575,
+        "dynamic": 0,
+        "total": 0.4310855646228575,
+        "events": 1
+      },
+      {
+        "a": "0xcebaa9b6a56dac2abc029c0699722d65ce8cc7ad",
+        "static": 0.4281390928880009,
+        "dynamic": 0,
+        "total": 0.4281390928880009,
+        "events": 1
+      },
+      {
+        "a": "0x82323643ee6ffd21a99a65e508cbcbe419ddd9d1",
+        "static": 0.42662168876746503,
+        "dynamic": 0,
+        "total": 0.42662168876746503,
+        "events": 1
+      },
+      {
+        "a": "0x8e1aad73aa4790f63a04b380037f0dc6e9cf4254",
+        "static": 0.42642817193779464,
+        "dynamic": 0,
+        "total": 0.42642817193779464,
+        "events": 1
+      },
+      {
+        "a": "0x47295690cb991279fc166a244b637559f3f26683",
+        "static": 0.42564725994867586,
+        "dynamic": 0,
+        "total": 0.42564725994867586,
+        "events": 1
+      },
+      {
+        "a": "0x21d682904618e190d30d82d25a32e0d8d618cd6e",
+        "static": 0.42526944750384255,
+        "dynamic": 0,
+        "total": 0.42526944750384255,
+        "events": 1
+      },
+      {
+        "a": "0x1b42ea74628ee76186e1773ee14449f4ee58660f",
+        "static": 0.4251787315374364,
+        "dynamic": 0,
+        "total": 0.4251787315374364,
+        "events": 1
+      },
+      {
+        "a": "0xf1ec96a8cc0015d0067ede0a3704e1e66c01fabd",
+        "static": 0.4243464864091578,
+        "dynamic": 0,
+        "total": 0.4243464864091578,
+        "events": 1
+      },
+      {
+        "a": "0xbcc86dbe359608b40154ed82b8472661c8a310d6",
+        "static": 0.4225596818409156,
+        "dynamic": 0,
+        "total": 0.4225596818409156,
+        "events": 1
+      },
+      {
+        "a": "0x8ab42998d4aeaefc5f12d631215b878cb5846828",
+        "static": 0.41937558554591853,
+        "dynamic": 0,
+        "total": 0.41937558554591853,
+        "events": 1
+      },
+      {
+        "a": "0xe7b245809c26aa4c66a5a4559bd0d3da2ad4850f",
+        "static": 0.4192589865437649,
+        "dynamic": 0,
+        "total": 0.4192589865437649,
+        "events": 1
+      },
+      {
+        "a": "0xf52dc025ddc9c05d252ce92a113fc14a4a0946cf",
+        "static": 0.4166784205773833,
+        "dynamic": 0,
+        "total": 0.4166784205773833,
+        "events": 1
+      },
+      {
+        "a": "0x9849c9f8bf54c661b2132407bc8d5c5333668b18",
+        "static": 0.41605150880887226,
+        "dynamic": 0,
+        "total": 0.41605150880887226,
         "events": 1
       },
       {
@@ -6016,10 +6639,80 @@
         "events": 1
       },
       {
+        "a": "0x9a51d5937a65b09183261059eb51bbd9d0c471d2",
+        "static": 0.41360900773111586,
+        "dynamic": 0,
+        "total": 0.41360900773111586,
+        "events": 1
+      },
+      {
+        "a": "0xc9850c43cf3eda74b98a59189d556824048312b3",
+        "static": 0.41265748988248735,
+        "dynamic": 0,
+        "total": 0.41265748988248735,
+        "events": 1
+      },
+      {
+        "a": "0x310c517c8299c6e63e248421501a6c4938a596a8",
+        "static": 0.40870010917530336,
+        "dynamic": 0,
+        "total": 0.40870010917530336,
+        "events": 1
+      },
+      {
+        "a": "0xe649a2b3fe19f966ba15a990ce5e0380d65562f0",
+        "static": 0.4084818489038041,
+        "dynamic": 0,
+        "total": 0.4084818489038041,
+        "events": 1
+      },
+      {
+        "a": "0xf24a6fd47613ea12614f89a995e3a568ff7be7cf",
+        "static": 0.40807476365682144,
+        "dynamic": 0,
+        "total": 0.40807476365682144,
+        "events": 1
+      },
+      {
+        "a": "0x385179e92a6d9c05d859be7d4540e647d78b98b9",
+        "static": 0.40769585369236394,
+        "dynamic": 0,
+        "total": 0.40769585369236394,
+        "events": 1
+      },
+      {
+        "a": "0x144a0f2dc4fa73601388d1c21aabf2b649982ec0",
+        "static": 0.4065690067080356,
+        "dynamic": 0,
+        "total": 0.4065690067080356,
+        "events": 1
+      },
+      {
+        "a": "0xa7e5513ae09947fc4e772606ade476b907d2ceb2",
+        "static": 0.40429514979055475,
+        "dynamic": 0,
+        "total": 0.40429514979055475,
+        "events": 1
+      },
+      {
         "a": "0xe4e2ed87ee3c628fcb31a48bb3ab9ef6d16cc427",
         "static": 0.40401824813479814,
         "dynamic": 0,
         "total": 0.40401824813479814,
+        "events": 1
+      },
+      {
+        "a": "0x0fbfd711ce356dd63a9a8a8b9e7e17595e235c91",
+        "static": 0.40291929982901975,
+        "dynamic": 0,
+        "total": 0.40291929982901975,
+        "events": 1
+      },
+      {
+        "a": "0x1f12af8f8f0a365d0bdd601cee17b02dfa23b346",
+        "static": 0.4025757655296027,
+        "dynamic": 0,
+        "total": 0.4025757655296027,
         "events": 1
       },
       {
@@ -6030,6 +6723,69 @@
         "events": 1
       },
       {
+        "a": "0xa9cb48924222ebc18b4f878383d52ee90a02299d",
+        "static": 0.40236867056989983,
+        "dynamic": 0,
+        "total": 0.40236867056989983,
+        "events": 1
+      },
+      {
+        "a": "0xefc43f197d9afa1e265ef307a3fbc9e0ec7bd0a9",
+        "static": 0.40214961898140145,
+        "dynamic": 0,
+        "total": 0.40214961898140145,
+        "events": 1
+      },
+      {
+        "a": "0xa446dc0b81489b2caedaccb1ad2bf3832cab30e5",
+        "static": 0.4019840109686157,
+        "dynamic": 0,
+        "total": 0.4019840109686157,
+        "events": 1
+      },
+      {
+        "a": "0x11cf3f41abf117113d27e877527a9c656f9bd95d",
+        "static": 0.4002314198497822,
+        "dynamic": 0,
+        "total": 0.4002314198497822,
+        "events": 1
+      },
+      {
+        "a": "0x3dea3758d4f6f9c849c56724cf40e4ff7c19b287",
+        "static": 0.39865556101501265,
+        "dynamic": 0,
+        "total": 0.39865556101501265,
+        "events": 1
+      },
+      {
+        "a": "0x49ecaabe188cce74c686106885729144bd364c11",
+        "static": 0.39862097990409,
+        "dynamic": 0,
+        "total": 0.39862097990409,
+        "events": 1
+      },
+      {
+        "a": "0xf438ebc2068ebf91e07ac40e742f8dc6d67e9841",
+        "static": 0.39785927054151915,
+        "dynamic": 0,
+        "total": 0.39785927054151915,
+        "events": 1
+      },
+      {
+        "a": "0x29c8f9d351088e0dcfd9afbc46d131d58e62cf6c",
+        "static": 0.3956227752031824,
+        "dynamic": 0,
+        "total": 0.3956227752031824,
+        "events": 1
+      },
+      {
+        "a": "0xedaea06cce06dfd3f41ab52f8f3bca7cc66faa9b",
+        "static": 0.39448770246792225,
+        "dynamic": 0,
+        "total": 0.39448770246792225,
+        "events": 1
+      },
+      {
         "a": "0x727c4796edcfe6cefd11e5a1e9a87b468a8de6d9",
         "static": 0.3943,
         "dynamic": 0,
@@ -6037,10 +6793,150 @@
         "events": 1
       },
       {
+        "a": "0x0ab4b42dd2e30d0568156fc0198dd7da70d29509",
+        "static": 0.3922447082842538,
+        "dynamic": 0,
+        "total": 0.3922447082842538,
+        "events": 1
+      },
+      {
+        "a": "0x23c6b8944d4ce671f82b0b91fbf07db0e3303b7e",
+        "static": 0.3914511701276184,
+        "dynamic": 0,
+        "total": 0.3914511701276184,
+        "events": 1
+      },
+      {
+        "a": "0x08f22cad062fd1bd30ae10bcbabd0b1e9a9a9373",
+        "static": 0.3911639059093408,
+        "dynamic": 0,
+        "total": 0.3911639059093408,
+        "events": 1
+      },
+      {
+        "a": "0xbd72a3da5ee459931ecb20936163bbb53ae60665",
+        "static": 0.39113878890171105,
+        "dynamic": 0,
+        "total": 0.39113878890171105,
+        "events": 1
+      },
+      {
+        "a": "0x0fc41b4f0462a488962b41176a987219ff8b407b",
+        "static": 0.39113878890171105,
+        "dynamic": 0,
+        "total": 0.39113878890171105,
+        "events": 1
+      },
+      {
+        "a": "0x9e71619be866ec80f6ca6dcff0d0ae8cc32535ba",
+        "static": 0.3906323019384385,
+        "dynamic": 0,
+        "total": 0.3906323019384385,
+        "events": 1
+      },
+      {
+        "a": "0x80c12634cb634dc6f7fa7dbe7267a3be7e5541bd",
+        "static": 0.3904730085316122,
+        "dynamic": 0,
+        "total": 0.3904730085316122,
+        "events": 1
+      },
+      {
+        "a": "0xb1d79d1b2b3b0c1c1281af8ba2e2872d59d5e4a8",
+        "static": 0.38876976487544185,
+        "dynamic": 0,
+        "total": 0.38876976487544185,
+        "events": 1
+      },
+      {
+        "a": "0x99409ffd61157232ac874ec8d47c9213d9e0ce38",
+        "static": 0.38876976487544185,
+        "dynamic": 0,
+        "total": 0.38876976487544185,
+        "events": 1
+      },
+      {
+        "a": "0x1efe4b8b6ce38f66885d30bba6683c91a0bb1bd3",
+        "static": 0.38795221397648016,
+        "dynamic": 0,
+        "total": 0.38795221397648016,
+        "events": 1
+      },
+      {
+        "a": "0x4ed5a85efdd9b154d3d65cd518ccea9d4c85cfca",
+        "static": 0.3874060613243099,
+        "dynamic": 0,
+        "total": 0.3874060613243099,
+        "events": 1
+      },
+      {
+        "a": "0x805d0ea55dc324fe8f779a22f20d55e70ac71332",
+        "static": 0.3870320736699382,
+        "dynamic": 0,
+        "total": 0.3870320736699382,
+        "events": 1
+      },
+      {
         "a": "0xbd324925bed6c4bc75a096d84744bf878e4a90e3",
         "static": 0.3867128494505895,
         "dynamic": 0,
         "total": 0.3867128494505895,
+        "events": 1
+      },
+      {
+        "a": "0x1ae98d6f5f237297caba67832566ae0f5cedde06",
+        "static": 0.3863232520425949,
+        "dynamic": 0,
+        "total": 0.3863232520425949,
+        "events": 1
+      },
+      {
+        "a": "0x5b03b320c7df5255c92ed626ba7b656f07fb25a5",
+        "static": 0.3851,
+        "dynamic": 0,
+        "total": 0.3851,
+        "events": 1
+      },
+      {
+        "a": "0x60bcd4c0afb5b5922f9319868df153db6ac66f4c",
+        "static": 0.3850352498622478,
+        "dynamic": 0,
+        "total": 0.3850352498622478,
+        "events": 1
+      },
+      {
+        "a": "0x12283cf8a81273f5bd550ce3f885dc4705345ad7",
+        "static": 0.38486958509894875,
+        "dynamic": 0,
+        "total": 0.38486958509894875,
+        "events": 1
+      },
+      {
+        "a": "0xbb0038f6c67784986d39a190e50442def8576fce",
+        "static": 0.3846911954550353,
+        "dynamic": 0,
+        "total": 0.3846911954550353,
+        "events": 1
+      },
+      {
+        "a": "0x31a61eb232eb2ec092e37be1de6a1161dac404de",
+        "static": 0.38455449157571187,
+        "dynamic": 0,
+        "total": 0.38455449157571187,
+        "events": 1
+      },
+      {
+        "a": "0x0b7bf1ae17c853c97eba8d799ce7c5f8f2386bf9",
+        "static": 0.3839999954632015,
+        "dynamic": 0,
+        "total": 0.3839999954632015,
+        "events": 1
+      },
+      {
+        "a": "0x16e71e55dc65aa5b6f45da2b76e96a5ddfc19359",
+        "static": 0.3839999954632015,
+        "dynamic": 0,
+        "total": 0.3839999954632015,
         "events": 1
       },
       {
@@ -6065,10 +6961,66 @@
         "events": 1
       },
       {
+        "a": "0xe5cb589880f13022daa3958061f32f8a9f086ce7",
+        "static": 0.38241024252773254,
+        "dynamic": 0,
+        "total": 0.38241024252773254,
+        "events": 1
+      },
+      {
+        "a": "0x95212ab034a68a6c58ca93d70cd7c332c6a6dc93",
+        "static": 0.3820972189987081,
+        "dynamic": 0,
+        "total": 0.3820972189987081,
+        "events": 1
+      },
+      {
+        "a": "0x9d1692c16d97da77970f4389a81f6e373b3a5d52",
+        "static": 0.3804882465293049,
+        "dynamic": 0,
+        "total": 0.3804882465293049,
+        "events": 1
+      },
+      {
+        "a": "0x2cf7709457f85ea1581b0a75b1c9d30033fd29af",
+        "static": 0.38030543251318344,
+        "dynamic": 0,
+        "total": 0.38030543251318344,
+        "events": 1
+      },
+      {
+        "a": "0x5155030eba7f64f549dbb8de65ddd41d13850b55",
+        "static": 0.3784,
+        "dynamic": 0,
+        "total": 0.3784,
+        "events": 1
+      },
+      {
+        "a": "0x21e9fba937c2efdf24ddaa6089266e70de11f3ce",
+        "static": 0.37838040624475155,
+        "dynamic": 0,
+        "total": 0.37838040624475155,
+        "events": 1
+      },
+      {
+        "a": "0xd3ac0bbf35e4641812c63ce54fd938e21cd01e26",
+        "static": 0.37794120665089037,
+        "dynamic": 0,
+        "total": 0.37794120665089037,
+        "events": 1
+      },
+      {
         "a": "0xb3b14f56f9f6c76e3d58c6cd710d3e2980c9be7b",
         "static": 0.376920867017342,
         "dynamic": 0,
         "total": 0.376920867017342,
+        "events": 1
+      },
+      {
+        "a": "0xaf25c960b221a95f237f5b9a423a52bb375db8cf",
+        "static": 0.3761060217019632,
+        "dynamic": 0,
+        "total": 0.3761060217019632,
         "events": 1
       },
       {
@@ -6086,10 +7038,52 @@
         "events": 1
       },
       {
+        "a": "0xddbbc4ad497bac9dc6bd1b29ced5365372c3972b",
+        "static": 0.37444938795661864,
+        "dynamic": 0,
+        "total": 0.37444938795661864,
+        "events": 1
+      },
+      {
+        "a": "0x9e3814aaf993056ae8ede3aa300571e2452893ea",
+        "static": 0.3735444097312717,
+        "dynamic": 0,
+        "total": 0.3735444097312717,
+        "events": 1
+      },
+      {
+        "a": "0x2143dea90a48cf722e433452226f85e16dfd0bce",
+        "static": 0.3734190293606919,
+        "dynamic": 0,
+        "total": 0.3734190293606919,
+        "events": 1
+      },
+      {
+        "a": "0x25b1622fca4b5db26798e56b9a68fccb8ea9bb15",
+        "static": 0.37340235277635225,
+        "dynamic": 0,
+        "total": 0.37340235277635225,
+        "events": 1
+      },
+      {
         "a": "0x341a4e50bff8bc2d636c4281c10ba68cc49e5e47",
         "static": 0.37324489980672115,
         "dynamic": 0,
         "total": 0.37324489980672115,
+        "events": 1
+      },
+      {
+        "a": "0xd9881eb8ea57ee6269612a5f976f9fad84b5180d",
+        "static": 0.3731636671652701,
+        "dynamic": 0,
+        "total": 0.3731636671652701,
+        "events": 1
+      },
+      {
+        "a": "0x95b297a201b540afd6c85b20cd16aa017a411257",
+        "static": 0.3728407840642838,
+        "dynamic": 0,
+        "total": 0.3728407840642838,
         "events": 1
       },
       {
@@ -6100,10 +7094,80 @@
         "events": 1
       },
       {
+        "a": "0x3384d73e8ca63afbc26dd5a1f0a52ab9b50c8db1",
+        "static": 0.3709576633622259,
+        "dynamic": 0,
+        "total": 0.3709576633622259,
+        "events": 1
+      },
+      {
+        "a": "0xa32b5c6ae9b1dc83e5f37615180a7e2bbb5b5729",
+        "static": 0.37074422261960693,
+        "dynamic": 0,
+        "total": 0.37074422261960693,
+        "events": 1
+      },
+      {
+        "a": "0xdf1d873d0c329c0434d7836ea96b95d89d14542c",
+        "static": 0.3705915094480395,
+        "dynamic": 0,
+        "total": 0.3705915094480395,
+        "events": 1
+      },
+      {
+        "a": "0x54fe8fe0d4b69b66f55256305e3cb4a7fbd1cc97",
+        "static": 0.3692987938587604,
+        "dynamic": 0,
+        "total": 0.3692987938587604,
+        "events": 1
+      },
+      {
+        "a": "0x87eef593bda791803bc633df318b512424b221f7",
+        "static": 0.3689045724143583,
+        "dynamic": 0,
+        "total": 0.3689045724143583,
+        "events": 1
+      },
+      {
+        "a": "0x0aca85cd1c3663ca056f937025f6e2743aaeeaa0",
+        "static": 0.36750425821180366,
+        "dynamic": 0,
+        "total": 0.36750425821180366,
+        "events": 1
+      },
+      {
         "a": "0x882c4316537873810e606205a783e837f087ba1b",
         "static": 0.36717907286736584,
         "dynamic": 0,
         "total": 0.36717907286736584,
+        "events": 1
+      },
+      {
+        "a": "0xc8796f8bbc14319de66b11075d2d5f32abeef555",
+        "static": 0.366435325341097,
+        "dynamic": 0,
+        "total": 0.366435325341097,
+        "events": 1
+      },
+      {
+        "a": "0x6ca8e7875f9ce72b1f56976ffbd0496b6d8dd908",
+        "static": 0.3663844394245157,
+        "dynamic": 0,
+        "total": 0.3663844394245157,
+        "events": 1
+      },
+      {
+        "a": "0xb82df7482a295113e19de3b56a591880c2a84f7e",
+        "static": 0.36610643637026513,
+        "dynamic": 0,
+        "total": 0.36610643637026513,
+        "events": 1
+      },
+      {
+        "a": "0x4414fc9378e3f252d54ba389673d5fcb8460001a",
+        "static": 0.3654942968300483,
+        "dynamic": 0,
+        "total": 0.3654942968300483,
         "events": 1
       },
       {
@@ -6114,10 +7178,150 @@
         "events": 1
       },
       {
+        "a": "0xeb51500efa71f312e2a18f60bc849c27b18def08",
+        "static": 0.36422778212473333,
+        "dynamic": 0,
+        "total": 0.36422778212473333,
+        "events": 1
+      },
+      {
         "a": "0x4098d4f9bda1ec5a6e40e167543d11ce75479b5e",
         "static": 0.3637438537227533,
         "dynamic": 0,
         "total": 0.3637438537227533,
+        "events": 1
+      },
+      {
+        "a": "0x51c90cce397dcd401f7912e09bea4a426ae58cef",
+        "static": 0.3620837748580265,
+        "dynamic": 0,
+        "total": 0.3620837748580265,
+        "events": 1
+      },
+      {
+        "a": "0xf7e3df93378ca0aec519aa10759803a826d96b8f",
+        "static": 0.36158052683645314,
+        "dynamic": 0,
+        "total": 0.36158052683645314,
+        "events": 1
+      },
+      {
+        "a": "0x40954cf79616163fddd810b5f25667a133f760c9",
+        "static": 0.36158052683645314,
+        "dynamic": 0,
+        "total": 0.36158052683645314,
+        "events": 1
+      },
+      {
+        "a": "0x2ac476d0916faaa92c02c523d2de67e2a3f42e11",
+        "static": 0.36133592337781045,
+        "dynamic": 0,
+        "total": 0.36133592337781045,
+        "events": 1
+      },
+      {
+        "a": "0x710be7619d06514e65f3289fe5a2666a97face5d",
+        "static": 0.3600948183503185,
+        "dynamic": 0,
+        "total": 0.3600948183503185,
+        "events": 1
+      },
+      {
+        "a": "0x34c73b683a3e35d9fa3b70ba06cc22bb3d40f01e",
+        "static": 0.35967131533406616,
+        "dynamic": 0,
+        "total": 0.35967131533406616,
+        "events": 1
+      },
+      {
+        "a": "0x3641fcdc4ce1020cb1897933c9d79b5dd858b6be",
+        "static": 0.3594256338325127,
+        "dynamic": 0,
+        "total": 0.3594256338325127,
+        "events": 1
+      },
+      {
+        "a": "0x4b59473b8d1e8a9ec065bbed0fa39f53e7188e42",
+        "static": 0.3588139953276662,
+        "dynamic": 0,
+        "total": 0.3588139953276662,
+        "events": 1
+      },
+      {
+        "a": "0xdeb3bc191f653579497ef45d58458436baee9054",
+        "static": 0.3587485412238292,
+        "dynamic": 0,
+        "total": 0.3587485412238292,
+        "events": 1
+      },
+      {
+        "a": "0x1846123fecc98d62b5771388a57eded531ee5999",
+        "static": 0.3586402420394735,
+        "dynamic": 0,
+        "total": 0.3586402420394735,
+        "events": 1
+      },
+      {
+        "a": "0x1599406f2c4e2e7798f84121ccdd0c51007ef14e",
+        "static": 0.3586296912595668,
+        "dynamic": 0,
+        "total": 0.3586296912595668,
+        "events": 1
+      },
+      {
+        "a": "0x86683a48bec7fe4f7372e10e50ce0d99e0000c1f",
+        "static": 0.35823687507502905,
+        "dynamic": 0,
+        "total": 0.35823687507502905,
+        "events": 1
+      },
+      {
+        "a": "0x4bc12133e1cff5d118ebf09f7b54dac1142bd564",
+        "static": 0.358,
+        "dynamic": 0,
+        "total": 0.358,
+        "events": 1
+      },
+      {
+        "a": "0x5a82271afec47f057165dede8c2b736fcd66206c",
+        "static": 0.3573684247342266,
+        "dynamic": 0,
+        "total": 0.3573684247342266,
+        "events": 1
+      },
+      {
+        "a": "0x7eead9e7a74ffb812f59b28c85574d5cabf174fe",
+        "static": 0.3569015066144431,
+        "dynamic": 0,
+        "total": 0.3569015066144431,
+        "events": 1
+      },
+      {
+        "a": "0x0aa8bda7ee475b1a4a20a694b64672d9b430aee8",
+        "static": 0.35526770980000655,
+        "dynamic": 0,
+        "total": 0.35526770980000655,
+        "events": 1
+      },
+      {
+        "a": "0xd04b6df1a5f9d603deed04c37319e2a2d7f49361",
+        "static": 0.3543097364851267,
+        "dynamic": 0,
+        "total": 0.3543097364851267,
+        "events": 1
+      },
+      {
+        "a": "0xf5455d62d5976a33c74b82118ef93234b8fad3a6",
+        "static": 0.3540045470481891,
+        "dynamic": 0,
+        "total": 0.3540045470481891,
+        "events": 1
+      },
+      {
+        "a": "0x9427e1a1e01cabc420934e697af97daf1ca279dc",
+        "static": 0.35387237411097233,
+        "dynamic": 0,
+        "total": 0.35387237411097233,
         "events": 1
       },
       {
@@ -6128,6 +7332,13 @@
         "events": 1
       },
       {
+        "a": "0xd079217ee6132cdc0fb303ee4f6038aa8d9e267d",
+        "static": 0.3526127682043792,
+        "dynamic": 0,
+        "total": 0.3526127682043792,
+        "events": 1
+      },
+      {
         "a": "0xe44a6abeeef084027744963592c2df8572afc8bb",
         "static": 0.3521300761583332,
         "dynamic": 0,
@@ -6135,1221 +7346,10 @@
         "events": 1
       },
       {
-        "a": "0x83cbe4634431129ccc46363f105cb7bec057cd7f",
-        "static": 0.3471522284123132,
+        "a": "0x52a5d5c2f66fe6373ee4a19d8942417dab617d81",
+        "static": 0.3515,
         "dynamic": 0,
-        "total": 0.3471522284123132,
-        "events": 1
-      },
-      {
-        "a": "0xe720453bcc2b0d13b625d832669f676380522df1",
-        "static": 0.342134997415408,
-        "dynamic": 0,
-        "total": 0.342134997415408,
-        "events": 1
-      },
-      {
-        "a": "0x27436a645e592bd5b893af656b433e8ae5f73075",
-        "static": 0.3365251105259962,
-        "dynamic": 0,
-        "total": 0.3365251105259962,
-        "events": 1
-      },
-      {
-        "a": "0x191a22ba4f8c9b09c218209fbb087b00b380f26c",
-        "static": 0.33552274113461084,
-        "dynamic": 0,
-        "total": 0.33552274113461084,
-        "events": 1
-      },
-      {
-        "a": "0xc231e7b66e90f2121acd5f821e7d5937d8aa214a",
-        "static": 0.3321528088256202,
-        "dynamic": 0,
-        "total": 0.3321528088256202,
-        "events": 1
-      },
-      {
-        "a": "0x47f705416866d911c07f078e125398ebc9d60078",
-        "static": 0.33000365877358023,
-        "dynamic": 0,
-        "total": 0.33000365877358023,
-        "events": 1
-      },
-      {
-        "a": "0x671a46f0bd3adc5e20ba05b2896670c05fc2bcc4",
-        "static": 0.3263302846398911,
-        "dynamic": 0,
-        "total": 0.3263302846398911,
-        "events": 1
-      },
-      {
-        "a": "0xc11ce930ad2fd9e1a239597f8040006d2d70518b",
-        "static": 0.32587685554803025,
-        "dynamic": 0,
-        "total": 0.32587685554803025,
-        "events": 1
-      },
-      {
-        "a": "0xf8a0cff222c9fd5fb40ea93355690d41493e178c",
-        "static": 0.3212689767002343,
-        "dynamic": 0,
-        "total": 0.3212689767002343,
-        "events": 1
-      },
-      {
-        "a": "0x58cfe5ff01536fdf983baf062e18bf44f0d23927",
-        "static": 0.3104069813857202,
-        "dynamic": 0,
-        "total": 0.3104069813857202,
-        "events": 1
-      },
-      {
-        "a": "0xade4282d45bbaf5838675970d412e4dedcf02c67",
-        "static": 0.30862090790029617,
-        "dynamic": 0,
-        "total": 0.30862090790029617,
-        "events": 1
-      },
-      {
-        "a": "0x9047a945764b3cd1e4acf0136cb2ed776e38480e",
-        "static": 0.3083952689651206,
-        "dynamic": 0,
-        "total": 0.3083952689651206,
-        "events": 1
-      },
-      {
-        "a": "0x5144d76d927ebdc3abe12c5fc9906ab0a6b5aaf5",
-        "static": 0.29859591984477973,
-        "dynamic": 0,
-        "total": 0.29859591984477973,
-        "events": 1
-      },
-      {
-        "a": "0x3e05ebcf63e85f9013cbcd23154c4915da3d55b3",
-        "static": 0.2964960752222916,
-        "dynamic": 0,
-        "total": 0.2964960752222916,
-        "events": 1
-      },
-      {
-        "a": "0xbef8aaa35e3609463937fbba9bba88d7ed2d0652",
-        "static": 0.29636107781804155,
-        "dynamic": 0,
-        "total": 0.29636107781804155,
-        "events": 1
-      },
-      {
-        "a": "0x708d8377e46b031a0c444f8970d7b050ab4f58af",
-        "static": 0.29504684224214356,
-        "dynamic": 0,
-        "total": 0.29504684224214356,
-        "events": 1
-      },
-      {
-        "a": "0x13ad7b840ab23d0f6a527454dfdaf116c1b215eb",
-        "static": 0.28047332543085474,
-        "dynamic": 0,
-        "total": 0.28047332543085474,
-        "events": 1
-      },
-      {
-        "a": "0xf04a6536e756c1be6fe8a1d0c67e3cbf44b53967",
-        "static": 0.27565354373672335,
-        "dynamic": 0,
-        "total": 0.27565354373672335,
-        "events": 1
-      },
-      {
-        "a": "0x7166d4d084dbd0ab679e7859fb27c3d42445ac50",
-        "static": 0.26474223861241575,
-        "dynamic": 0,
-        "total": 0.26474223861241575,
-        "events": 1
-      },
-      {
-        "a": "0xa4a2484da7daac84d4abf94a281a2d7cb04e66ed",
-        "static": 0.2640029270188642,
-        "dynamic": 0,
-        "total": 0.2640029270188642,
-        "events": 1
-      },
-      {
-        "a": "0xeebb5dbc3b5bd79040d9104a89aad998714e2e13",
-        "static": 0.2570187818619426,
-        "dynamic": 0,
-        "total": 0.2570187818619426,
-        "events": 1
-      },
-      {
-        "a": "0x6e4e098092b49e63fb5d67cc04bafaed2f50243a",
-        "static": 0.2562181473715994,
-        "dynamic": 0,
-        "total": 0.2562181473715994,
-        "events": 1
-      },
-      {
-        "a": "0x90f49537a56e8cc433b8f69929cc1ec205c33f7d",
-        "static": 0.2532335125480659,
-        "dynamic": 0,
-        "total": 0.2532335125480659,
-        "events": 1
-      },
-      {
-        "a": "0x4c689b441ef512b4493daa5875faa294e2daaaee",
-        "static": 0.2504664519244881,
-        "dynamic": 0,
-        "total": 0.2504664519244881,
-        "events": 1
-      },
-      {
-        "a": "0xffb1befadb72da07bbc9c42da1539cee8f80b5fd",
-        "static": 0.25,
-        "dynamic": 0,
-        "total": 0.25,
-        "events": 1
-      },
-      {
-        "a": "0xe7f489a58b5ad5712b493c50f713b61bd6f7831a",
-        "static": 0.2477100788438789,
-        "dynamic": 0,
-        "total": 0.2477100788438789,
-        "events": 1
-      },
-      {
-        "a": "0x9a6598b4690449300a6b5aa94b10d6e6cd92028e",
-        "static": 0.24745900815317015,
-        "dynamic": 0,
-        "total": 0.24745900815317015,
-        "events": 1
-      },
-      {
-        "a": "0x56f559de048ad6f97ede0103547cc0c7c3df4f14",
-        "static": 0.24298968980837965,
-        "dynamic": 0,
-        "total": 0.24298968980837965,
-        "events": 1
-      },
-      {
-        "a": "0x89851dae992c910d8f9f2911f79b04c2895775fe",
-        "static": 0.23885152192979628,
-        "dynamic": 0,
-        "total": 0.23885152192979628,
-        "events": 1
-      },
-      {
-        "a": "0x0721c759650724a99b609405406ec0c0839598a2",
-        "static": 0.23485896571683118,
-        "dynamic": 0,
-        "total": 0.23485896571683118,
-        "events": 1
-      },
-      {
-        "a": "0xb0a2757f610aa9c12c260e001267b7af29384681",
-        "static": 0.23198649175419844,
-        "dynamic": 0,
-        "total": 0.23198649175419844,
-        "events": 1
-      },
-      {
-        "a": "0x0b3112b86f7f3f24f70613da77eccff034dc6884",
-        "static": 0.2306608631089337,
-        "dynamic": 0,
-        "total": 0.2306608631089337,
-        "events": 1
-      },
-      {
-        "a": "0x333a6321a087354de43e355e25fec1a05bdae2e3",
-        "static": 0.2224606811368746,
-        "dynamic": 0,
-        "total": 0.2224606811368746,
-        "events": 1
-      },
-      {
-        "a": "0x35f1f7d94474e4c6ecb71a750d81f2ea2d20500a",
-        "static": 0.22210055547946303,
-        "dynamic": 0,
-        "total": 0.22210055547946303,
-        "events": 1
-      },
-      {
-        "a": "0xaa5efb752bff9153df341538a7154cc12d7473e3",
-        "static": 0.2190222533992208,
-        "dynamic": 0,
-        "total": 0.2190222533992208,
-        "events": 1
-      },
-      {
-        "a": "0xf43466c389b4a14d3ded739f32699cb3f26e1314",
-        "static": 0.21841519793979788,
-        "dynamic": 0,
-        "total": 0.21841519793979788,
-        "events": 1
-      },
-      {
-        "a": "0xbec6b7d7efcbe4ef95bd6016f6e1d9cfffe66191",
-        "static": 0.21488838390465567,
-        "dynamic": 0,
-        "total": 0.21488838390465567,
-        "events": 1
-      },
-      {
-        "a": "0x53400b9f0a7c2a913ec1c2012ea287cecace5594",
-        "static": 0.21483059693663753,
-        "dynamic": 0,
-        "total": 0.21483059693663753,
-        "events": 1
-      },
-      {
-        "a": "0xf676eb7d7e88d2c9de554c832256569bf628b814",
-        "static": 0.2137117660344618,
-        "dynamic": 0,
-        "total": 0.2137117660344618,
-        "events": 1
-      },
-      {
-        "a": "0x7ff1e684ec5698c235f43f4608ca7e3414db3dc0",
-        "static": 0.21358978310158647,
-        "dynamic": 0,
-        "total": 0.21358978310158647,
-        "events": 1
-      },
-      {
-        "a": "0x39a0f7295523ef752f44a2e1a60b578d7d138b8b",
-        "static": 0.21320153288568044,
-        "dynamic": 0,
-        "total": 0.21320153288568044,
-        "events": 1
-      },
-      {
-        "a": "0x04ff6831eb45fa59768bd00c8d8035a7999aea4c",
-        "static": 0.2118735117522157,
-        "dynamic": 0,
-        "total": 0.2118735117522157,
-        "events": 1
-      },
-      {
-        "a": "0x2851a3a40dc24224b0c3a96a13f09183a4536f2a",
-        "static": 0.21127621778582237,
-        "dynamic": 0,
-        "total": 0.21127621778582237,
-        "events": 1
-      },
-      {
-        "a": "0x94151057463a8b8388ec292e1fc64343c4f084a3",
-        "static": 0.20598660643601088,
-        "dynamic": 0,
-        "total": 0.20598660643601088,
-        "events": 1
-      },
-      {
-        "a": "0x867b73d071b61a710e7af2f8a25fec4dde515be6",
-        "static": 0.20388468404561708,
-        "dynamic": 0,
-        "total": 0.20388468404561708,
-        "events": 1
-      },
-      {
-        "a": "0x65c08344424ddc412a117f58332a6a01596b120a",
-        "static": 0.20125486161657488,
-        "dynamic": 0,
-        "total": 0.20125486161657488,
-        "events": 1
-      },
-      {
-        "a": "0x607f6fb17ff6924112287496b1662d69106a2ded",
-        "static": 0.2002474255252211,
-        "dynamic": 0,
-        "total": 0.2002474255252211,
-        "events": 1
-      },
-      {
-        "a": "0x682c66b1337daca76c476832c28b32bc79d551eb",
-        "static": 0.19953123984335383,
-        "dynamic": 0,
-        "total": 0.19953123984335383,
-        "events": 1
-      },
-      {
-        "a": "0xdb9e68e754dcc50fdb02ec13b514931d0580aca2",
-        "static": 0.19539792224108968,
-        "dynamic": 0,
-        "total": 0.19539792224108968,
-        "events": 1
-      },
-      {
-        "a": "0xb1e88adbea45304e18bf96346d97af1acb7a1e18",
-        "static": 0.19261559413414792,
-        "dynamic": 0,
-        "total": 0.19261559413414792,
-        "events": 1
-      },
-      {
-        "a": "0x5ff5d88d43aa9960fa0c8980ce2f97447bff1dab",
-        "static": 0.19045855454751143,
-        "dynamic": 0,
-        "total": 0.19045855454751143,
-        "events": 1
-      },
-      {
-        "a": "0x8cc7bd396894d64f00b8da1a6a372a619d278f9f",
-        "static": 0.18887462752923445,
-        "dynamic": 0,
-        "total": 0.18887462752923445,
-        "events": 1
-      },
-      {
-        "a": "0x0aa24f021f07a89065b02531c9501b9843441ff9",
-        "static": 0.18546044701674141,
-        "dynamic": 0,
-        "total": 0.18546044701674141,
-        "events": 1
-      },
-      {
-        "a": "0xed775c549107558e8c1288e38edf97d70636291b",
-        "static": 0.1814996895356051,
-        "dynamic": 0,
-        "total": 0.1814996895356051,
-        "events": 1
-      },
-      {
-        "a": "0x1e9e352fbf0c443020e7ed1f6fdf038899b7afa8",
-        "static": 0.18140085687431018,
-        "dynamic": 0,
-        "total": 0.18140085687431018,
-        "events": 1
-      },
-      {
-        "a": "0xcca5814ef42b5c739a8c9d12af34e53f4b6f47a8",
-        "static": 0.18066540427005875,
-        "dynamic": 0,
-        "total": 0.18066540427005875,
-        "events": 1
-      },
-      {
-        "a": "0xa3fbd2223fe76e5c733266fc1942b52b3feb50b0",
-        "static": 0.17760107529211575,
-        "dynamic": 0,
-        "total": 0.17760107529211575,
-        "events": 1
-      },
-      {
-        "a": "0x5c15980b7565227642db1905196a76ce93bed693",
-        "static": 0.1771399240330152,
-        "dynamic": 0,
-        "total": 0.1771399240330152,
-        "events": 1
-      },
-      {
-        "a": "0x3b5061eee55a0c16906ef7e6e89b813328a027a1",
-        "static": 0.17665733508914377,
-        "dynamic": 0,
-        "total": 0.17665733508914377,
-        "events": 1
-      },
-      {
-        "a": "0xb9c5a4fae67c0c7c6f0c872d982ef72a19998046",
-        "static": 0.17558435566861524,
-        "dynamic": 0,
-        "total": 0.17558435566861524,
-        "events": 1
-      },
-      {
-        "a": "0x4ee974e809258818c902656019b9df2cad030730",
-        "static": 0.17296457089442213,
-        "dynamic": 0,
-        "total": 0.17296457089442213,
-        "events": 1
-      },
-      {
-        "a": "0xa02bcd99958acb42ae2f8c942118c67b93b16ee1",
-        "static": 0.17108810056644677,
-        "dynamic": 0,
-        "total": 0.17108810056644677,
-        "events": 1
-      },
-      {
-        "a": "0x4ef719ecb9e34f2ef3e29ae551c5751489eff678",
-        "static": 0.17007645219178416,
-        "dynamic": 0,
-        "total": 0.17007645219178416,
-        "events": 1
-      },
-      {
-        "a": "0x3cd7824ba4859acc0f9606212206d406ec2ca2bd",
-        "static": 0.1645986742809613,
-        "dynamic": 0,
-        "total": 0.1645986742809613,
-        "events": 1
-      },
-      {
-        "a": "0xa401d9e19ec4d045ced7114a518336f0ff1735d8",
-        "static": 0.16323439506488052,
-        "dynamic": 0,
-        "total": 0.16323439506488052,
-        "events": 1
-      },
-      {
-        "a": "0x33529268fc08463980d903980c9aab420f9c2b6a",
-        "static": 0.16195625667148952,
-        "dynamic": 0,
-        "total": 0.16195625667148952,
-        "events": 1
-      },
-      {
-        "a": "0x3e4c684d0fce63f99a825c41c332aaf28caa8ac4",
-        "static": 0.1608980071759578,
-        "dynamic": 0,
-        "total": 0.1608980071759578,
-        "events": 1
-      },
-      {
-        "a": "0xa11aa00b96dd376a71e740d90820459f00dfb51b",
-        "static": 0.1608980071759578,
-        "dynamic": 0,
-        "total": 0.1608980071759578,
-        "events": 1
-      },
-      {
-        "a": "0x34391f0fe4a8887c0ff2d350170b0d350d7c923f",
-        "static": 0.1608980071759578,
-        "dynamic": 0,
-        "total": 0.1608980071759578,
-        "events": 1
-      },
-      {
-        "a": "0xe51ce30437f60e7bbbea261260312ed3c9cc713d",
-        "static": 0.1602903547045222,
-        "dynamic": 0,
-        "total": 0.1602903547045222,
-        "events": 1
-      },
-      {
-        "a": "0xc0f0cda369c6e207a44620acda4cde43ca497751",
-        "static": 0.15960580377365421,
-        "dynamic": 0,
-        "total": 0.15960580377365421,
-        "events": 1
-      },
-      {
-        "a": "0x9e3fafb742428558120bf9819bf2cfe3eaa6cdcd",
-        "static": 0.1592208989371402,
-        "dynamic": 0,
-        "total": 0.1592208989371402,
-        "events": 1
-      },
-      {
-        "a": "0xbfbf2ccc3b33f3e5161873a593589f37a61f035b",
-        "static": 0.15865188876664296,
-        "dynamic": 0,
-        "total": 0.15865188876664296,
-        "events": 1
-      },
-      {
-        "a": "0x96f1f1dc153ae93658fdc03f9e52d9bfac7bdaad",
-        "static": 0.1559,
-        "dynamic": 0,
-        "total": 0.1559,
-        "events": 1
-      },
-      {
-        "a": "0x258191241735920324abdafac2a521d124f0992e",
-        "static": 0.15526085640964057,
-        "dynamic": 0,
-        "total": 0.15526085640964057,
-        "events": 1
-      },
-      {
-        "a": "0x2387bec2c534dd722f946be58a185d016d69a35c",
-        "static": 0.1541330499677553,
-        "dynamic": 0,
-        "total": 0.1541330499677553,
-        "events": 1
-      },
-      {
-        "a": "0xe3c3412d2aeffa9581f530db48fb7543f03c14ca",
-        "static": 0.15277438201808882,
-        "dynamic": 0,
-        "total": 0.15277438201808882,
-        "events": 1
-      },
-      {
-        "a": "0x116d033a03222f1e23981534db87c98b100bf14e",
-        "static": 0.15210090351078714,
-        "dynamic": 0,
-        "total": 0.15210090351078714,
-        "events": 1
-      },
-      {
-        "a": "0xd121da75691d14ec80f8fc0c10ce6b1e021deeb4",
-        "static": 0.15097854946619102,
-        "dynamic": 0,
-        "total": 0.15097854946619102,
-        "events": 1
-      },
-      {
-        "a": "0x545a14a93a2d40aa9805c816cc1da42626a6ed16",
-        "static": 0.15055663680740877,
-        "dynamic": 0,
-        "total": 0.15055663680740877,
-        "events": 1
-      },
-      {
-        "a": "0x0a71b05222bae1a091b05575fda3f17617b1fb4a",
-        "static": 0.15,
-        "dynamic": 0,
-        "total": 0.15,
-        "events": 1
-      },
-      {
-        "a": "0x5d0ecfdf0e7040a55ceaeb434e084a605672db3b",
-        "static": 0.14999121047370648,
-        "dynamic": 0,
-        "total": 0.14999121047370648,
-        "events": 1
-      },
-      {
-        "a": "0xfa27285ce2eb0ad8f58cca3ecc7d74df2f39edcf",
-        "static": 0.1497043114411261,
-        "dynamic": 0,
-        "total": 0.1497043114411261,
-        "events": 1
-      },
-      {
-        "a": "0xbf2cc200f5ca53fe334f9c34abf783e022132e36",
-        "static": 0.1486204108252485,
-        "dynamic": 0,
-        "total": 0.1486204108252485,
-        "events": 1
-      },
-      {
-        "a": "0xc4d4096f3415ff687dc34e2c88ba604d6fd04548",
-        "static": 0.14834660226119223,
-        "dynamic": 0,
-        "total": 0.14834660226119223,
-        "events": 1
-      },
-      {
-        "a": "0x6036242057510493960853dfc658243d66b87a07",
-        "static": 0.14599269410592255,
-        "dynamic": 0,
-        "total": 0.14599269410592255,
-        "events": 1
-      },
-      {
-        "a": "0x89f34569c37bf67e1a499dc1c7b8abd7d7a7c332",
-        "static": 0.14356185462702495,
-        "dynamic": 0,
-        "total": 0.14356185462702495,
-        "events": 1
-      },
-      {
-        "a": "0x8ca3b2a3764e5af28e857a6429b7edce70a43f3a",
-        "static": 0.1429223963401817,
-        "dynamic": 0,
-        "total": 0.1429223963401817,
-        "events": 1
-      },
-      {
-        "a": "0x94b1ae9e9df3f3b2ad748970812c1327b59c3ad0",
-        "static": 0.1425229967668475,
-        "dynamic": 0,
-        "total": 0.1425229967668475,
-        "events": 1
-      },
-      {
-        "a": "0x40dc129b4cd7bacf3b6ae8c4713ab1b7e5669d3a",
-        "static": 0.14242405555702703,
-        "dynamic": 0,
-        "total": 0.14242405555702703,
-        "events": 1
-      },
-      {
-        "a": "0x33dc57a5db16745adf64a24bfc31d93188f258ae",
-        "static": 0.13971439308960176,
-        "dynamic": 0,
-        "total": 0.13971439308960176,
-        "events": 1
-      },
-      {
-        "a": "0x0a57510d97fef7c7edae01b98fea8763cfcd15e6",
-        "static": 0.13962594629716682,
-        "dynamic": 0,
-        "total": 0.13962594629716682,
-        "events": 1
-      },
-      {
-        "a": "0x3c620350bcf6bb3692784bdd562c12b68471f6b8",
-        "static": 0.13941592518400386,
-        "dynamic": 0,
-        "total": 0.13941592518400386,
-        "events": 1
-      },
-      {
-        "a": "0x2f728d79f64c784d2355442f53332e7fd3475af8",
-        "static": 0.1393794456724996,
-        "dynamic": 0,
-        "total": 0.1393794456724996,
-        "events": 1
-      },
-      {
-        "a": "0x4daaf3b36e0379c15a8fa35688f97b953cc8db8f",
-        "static": 0.13672077489320328,
-        "dynamic": 0,
-        "total": 0.13672077489320328,
-        "events": 1
-      },
-      {
-        "a": "0xd33ed9e5fc51cf89f0ba8f8bd3450dda2651bf3a",
-        "static": 0.1327833728021563,
-        "dynamic": 0,
-        "total": 0.1327833728021563,
-        "events": 1
-      },
-      {
-        "a": "0xbab69431c5fb67ab0240f68b816240775fddfa4f",
-        "static": 0.13244937477686328,
-        "dynamic": 0,
-        "total": 0.13244937477686328,
-        "events": 1
-      },
-      {
-        "a": "0x3031a1c5915c6354473eb4332ba28b0b915db3ea",
-        "static": 0.13207473333606767,
-        "dynamic": 0,
-        "total": 0.13207473333606767,
-        "events": 1
-      },
-      {
-        "a": "0x35c0eab1a176ffceb153eae903427401716e5302",
-        "static": 0.13057597298531864,
-        "dynamic": 0,
-        "total": 0.13057597298531864,
-        "events": 1
-      },
-      {
-        "a": "0x30f816c51855ceb0e87649b62ec87452691ccfa6",
-        "static": 0.13023007543462117,
-        "dynamic": 0,
-        "total": 0.13023007543462117,
-        "events": 1
-      },
-      {
-        "a": "0x22e2f46d688d1ad77e839c73190f4e1807ce3da3",
-        "static": 0.129440845095262,
-        "dynamic": 0,
-        "total": 0.129440845095262,
-        "events": 1
-      },
-      {
-        "a": "0x774a5e99ae829bd85db81f298022bc145a82fa3f",
-        "static": 0.12786261368887822,
-        "dynamic": 0,
-        "total": 0.12786261368887822,
-        "events": 1
-      },
-      {
-        "a": "0x68e77a381860a1ce213a3370dd0dc61a89d99130",
-        "static": 0.1274838458337512,
-        "dynamic": 0,
-        "total": 0.1274838458337512,
-        "events": 1
-      },
-      {
-        "a": "0xb4c0c28f760c18fca17133487a47e56a4d7f72a0",
-        "static": 0.12658399124182135,
-        "dynamic": 0,
-        "total": 0.12658399124182135,
-        "events": 1
-      },
-      {
-        "a": "0xf61e4e9c3bf6202073e43199cbb512f65be165ab",
-        "static": 0.12436217799926706,
-        "dynamic": 0,
-        "total": 0.12436217799926706,
-        "events": 1
-      },
-      {
-        "a": "0x15b702f7610065728df2cb5a946b92aeaf5134c7",
-        "static": 0.1237729776239698,
-        "dynamic": 0,
-        "total": 0.1237729776239698,
-        "events": 1
-      },
-      {
-        "a": "0x5fd6191277380d26d1f65cc6727771a2bdeda670",
-        "static": 0.12342709149471925,
-        "dynamic": 0,
-        "total": 0.12342709149471925,
-        "events": 1
-      },
-      {
-        "a": "0x2e56eba3c4be2a20db0ce85210f079bd0997b36c",
-        "static": 0.12335734139610761,
-        "dynamic": 0,
-        "total": 0.12335734139610761,
-        "events": 1
-      },
-      {
-        "a": "0x094910f0b496b490fcf926bf1f563f3e3f4df6db",
-        "static": 0.12300086110872871,
-        "dynamic": 0,
-        "total": 0.12300086110872871,
-        "events": 1
-      },
-      {
-        "a": "0xb4646497dd724958a5938c05672f20bf1e96c6f5",
-        "static": 0.12232013339916208,
-        "dynamic": 0,
-        "total": 0.12232013339916208,
-        "events": 1
-      },
-      {
-        "a": "0x336f7a6a10ec0aed3bc72b47539f6b20e1b82e35",
-        "static": 0.11884072254883883,
-        "dynamic": 0,
-        "total": 0.11884072254883883,
-        "events": 1
-      },
-      {
-        "a": "0x250350a68f567f9ab571b1a30c2bc9c3537ce135",
-        "static": 0.11737379151298005,
-        "dynamic": 0,
-        "total": 0.11737379151298005,
-        "events": 1
-      },
-      {
-        "a": "0x86c6377f03d33b6141c5deba9929fe517c9b28ce",
-        "static": 0.1171826363743449,
-        "dynamic": 0,
-        "total": 0.1171826363743449,
-        "events": 1
-      },
-      {
-        "a": "0xa88cdca58e78eee5707a8cb8c1a1e6c555995736",
-        "static": 0.11557763346890756,
-        "dynamic": 0,
-        "total": 0.11557763346890756,
-        "events": 1
-      },
-      {
-        "a": "0x1cc1ea2671c1d38033f9dd76c6c048cb8b373340",
-        "static": 0.11538965713145559,
-        "dynamic": 0,
-        "total": 0.11538965713145559,
-        "events": 1
-      },
-      {
-        "a": "0x6cfbe60a4657da1615bbed4fa5a7305ca5ba0f08",
-        "static": 0.11321785351634264,
-        "dynamic": 0,
-        "total": 0.11321785351634264,
-        "events": 1
-      },
-      {
-        "a": "0x9648789b6b8de9ba6cc72b5fee5867798e1abb43",
-        "static": 0.11306911158050373,
-        "dynamic": 0,
-        "total": 0.11306911158050373,
-        "events": 1
-      },
-      {
-        "a": "0xb0e444be0b266b9cd752f2786facee4d9fc40909",
-        "static": 0.11264089269913638,
-        "dynamic": 0,
-        "total": 0.11264089269913638,
-        "events": 1
-      },
-      {
-        "a": "0x0cb0cddc88a93adad890582d5a6482839423375a",
-        "static": 0.11252770970171895,
-        "dynamic": 0,
-        "total": 0.11252770970171895,
-        "events": 1
-      },
-      {
-        "a": "0xc0f37c909cc43d10bd1dbaaa531fb08334f78e07",
-        "static": 0.11133913130384256,
-        "dynamic": 0,
-        "total": 0.11133913130384256,
-        "events": 1
-      },
-      {
-        "a": "0xda18af312c3858d418f367b29c28ed05e8c12297",
-        "static": 0.11042583613922972,
-        "dynamic": 0,
-        "total": 0.11042583613922972,
-        "events": 1
-      },
-      {
-        "a": "0x4528da7d83e67c4a9a25dc53433637c98e7a9f8f",
-        "static": 0.11003904760578376,
-        "dynamic": 0,
-        "total": 0.11003904760578376,
-        "events": 1
-      },
-      {
-        "a": "0xcd5e538fca8dfc0e7d66166f5a2c5c5527b97963",
-        "static": 0.10975808785239412,
-        "dynamic": 0,
-        "total": 0.10975808785239412,
-        "events": 1
-      },
-      {
-        "a": "0x83d6dad0037bc79554a556cdf2fbc2e8f899349a",
-        "static": 0.1094392209258608,
-        "dynamic": 0,
-        "total": 0.1094392209258608,
-        "events": 1
-      },
-      {
-        "a": "0x9399edb4f42249e49678133c40dce063c9a74e98",
-        "static": 0.10918853589179525,
-        "dynamic": 0,
-        "total": 0.10918853589179525,
-        "events": 1
-      },
-      {
-        "a": "0xf6627cd913a57239cccdb8dd7cc077fabedcdfa0",
-        "static": 0.10650655662700874,
-        "dynamic": 0,
-        "total": 0.10650655662700874,
-        "events": 1
-      },
-      {
-        "a": "0x19323897640f508652f7a7f8353cc8186d8feadf",
-        "static": 0.10647286697814573,
-        "dynamic": 0,
-        "total": 0.10647286697814573,
-        "events": 1
-      },
-      {
-        "a": "0xf18ddf2c435db3f2ad617ebc636ed5ae6509dfed",
-        "static": 0.10625898987062023,
-        "dynamic": 0,
-        "total": 0.10625898987062023,
-        "events": 1
-      },
-      {
-        "a": "0x93511ec5c5b1420bde348ed7c30641907b667937",
-        "static": 0.10596604918064537,
-        "dynamic": 0,
-        "total": 0.10596604918064537,
-        "events": 1
-      },
-      {
-        "a": "0x19ce711ef373041ad5f13bfd9c9d643d51a84be1",
-        "static": 0.10587861723236885,
-        "dynamic": 0,
-        "total": 0.10587861723236885,
-        "events": 1
-      },
-      {
-        "a": "0xafaf4eb7a8e3eb94e7e73448bf951fb194cfd7e9",
-        "static": 0.10537997522620375,
-        "dynamic": 0,
-        "total": 0.10537997522620375,
-        "events": 1
-      },
-      {
-        "a": "0x87a55202379778b5cfb5003208176fbd44946e1b",
-        "static": 0.10533537039716262,
-        "dynamic": 0,
-        "total": 0.10533537039716262,
-        "events": 1
-      },
-      {
-        "a": "0x41a7e18ffa0d3e3a7bdc46562cbac08480f21895",
-        "static": 0.10483292797978093,
-        "dynamic": 0,
-        "total": 0.10483292797978093,
-        "events": 1
-      },
-      {
-        "a": "0x93f59669cfed4a52ec60844dd247714956240e03",
-        "static": 0.10461540607508861,
-        "dynamic": 0,
-        "total": 0.10461540607508861,
-        "events": 1
-      },
-      {
-        "a": "0x343b4d298e3d08751228ea620a2534035e76bd91",
-        "static": 0.1033548352563543,
-        "dynamic": 0,
-        "total": 0.1033548352563543,
-        "events": 1
-      },
-      {
-        "a": "0x266840c8738b35f02e1e9e97389c963fa10fa1d8",
-        "static": 0.10315803226951882,
-        "dynamic": 0,
-        "total": 0.10315803226951882,
-        "events": 1
-      },
-      {
-        "a": "0x69f30f3d4450a4d565974d49749410149c8d0669",
-        "static": 0.10215477453796662,
-        "dynamic": 0,
-        "total": 0.10215477453796662,
-        "events": 1
-      },
-      {
-        "a": "0x40b5cda71c65554e8b7ebcbd10104947a1da7cdb",
-        "static": 0.10190702615396141,
-        "dynamic": 0,
-        "total": 0.10190702615396141,
-        "events": 1
-      },
-      {
-        "a": "0xe27cd92d0c4f0bd33f223cc21ddda99ec87b3675",
-        "static": 0.10127687645559136,
-        "dynamic": 0,
-        "total": 0.10127687645559136,
-        "events": 1
-      },
-      {
-        "a": "0xa57812cd38f7a884e9e161d072dd2bec4fa57582",
-        "static": 0.10095955234884584,
-        "dynamic": 0,
-        "total": 0.10095955234884584,
-        "events": 1
-      },
-      {
-        "a": "0xfa7cb2729afc321ab2b65bca1c816af024419252",
-        "static": 0.10066231324257607,
-        "dynamic": 0,
-        "total": 0.10066231324257607,
-        "events": 1
-      },
-      {
-        "a": "0x4d26a9e456bd39ae34d44a23c8765fbca1902a54",
-        "static": 0.10047022374191421,
-        "dynamic": 0,
-        "total": 0.10047022374191421,
-        "events": 1
-      },
-      {
-        "a": "0x2de6ae0813f669d4f85a04775830b9ecbd5beab5",
-        "static": 0.09972695111476436,
-        "dynamic": 0,
-        "total": 0.09972695111476436,
-        "events": 1
-      },
-      {
-        "a": "0x9f32d7f8196c8bf8a3202cb401ad5d3bc305203e",
-        "static": 0.09929748273318605,
-        "dynamic": 0,
-        "total": 0.09929748273318605,
-        "events": 1
-      },
-      {
-        "a": "0x0390e9547d462ff27f285dd27f6ece16777adbce",
-        "static": 0.098963406614394,
-        "dynamic": 0,
-        "total": 0.098963406614394,
-        "events": 1
-      },
-      {
-        "a": "0xfa5ac208c918de1253066de9a2eb5698ee2e4f30",
-        "static": 0.09851179481339188,
-        "dynamic": 0,
-        "total": 0.09851179481339188,
-        "events": 1
-      },
-      {
-        "a": "0x3726c81ef13234b0c4f46eed156f15ed7eb7860a",
-        "static": 0.09836409787717877,
-        "dynamic": 0,
-        "total": 0.09836409787717877,
-        "events": 1
-      },
-      {
-        "a": "0x6a4bde1b1925f2ce6f4d87fc1970ceb3489f8adf",
-        "static": 0.09820005962393111,
-        "dynamic": 0,
-        "total": 0.09820005962393111,
-        "events": 1
-      },
-      {
-        "a": "0x3969b7f983d4b37c7faaf0f5229f7c1d18396f56",
-        "static": 0.09818336419904361,
-        "dynamic": 0,
-        "total": 0.09818336419904361,
-        "events": 1
-      },
-      {
-        "a": "0x38495b238b147c2bbab57aad3425eef7aa399cf3",
-        "static": 0.09744036645378046,
-        "dynamic": 0,
-        "total": 0.09744036645378046,
-        "events": 1
-      },
-      {
-        "a": "0x21e74e82b2ec5e64fcf768a778532345363bf681",
-        "static": 0.09675024264870409,
-        "dynamic": 0,
-        "total": 0.09675024264870409,
-        "events": 1
-      },
-      {
-        "a": "0xfa8826292d7b791df8581446af8726edacec819b",
-        "static": 0.09636872281661954,
-        "dynamic": 0,
-        "total": 0.09636872281661954,
-        "events": 1
-      },
-      {
-        "a": "0xa32ce48d6535ee908859760b39f8af6aff29a7de",
-        "static": 0.0962,
-        "dynamic": 0,
-        "total": 0.0962,
-        "events": 1
-      },
-      {
-        "a": "0x55935af39d94ab17a3d9e748be907bba4fd3d304",
-        "static": 0.09557172747456162,
-        "dynamic": 0,
-        "total": 0.09557172747456162,
-        "events": 1
-      },
-      {
-        "a": "0x52fb82566e9319215fac33e5c6c537da271f8b9c",
-        "static": 0.095571586466015,
-        "dynamic": 0,
-        "total": 0.095571586466015,
-        "events": 1
-      },
-      {
-        "a": "0xa37e83c942090f82e0a0098aa52cb1e6c5a4ea2c",
-        "static": 0.09496845946562683,
-        "dynamic": 0,
-        "total": 0.09496845946562683,
-        "events": 1
-      },
-      {
-        "a": "0x235f1252bbb59c51d57e122efa62b83ce2570582",
-        "static": 0.09477959992790484,
-        "dynamic": 0,
-        "total": 0.09477959992790484,
-        "events": 1
-      },
-      {
-        "a": "0x6eef49874403078555bc139d2da404748c41e510",
-        "static": 0.09469020805568756,
-        "dynamic": 0,
-        "total": 0.09469020805568756,
-        "events": 1
-      },
-      {
-        "a": "0xccf7396e7807c4616db1b1b7532848e72b87d141",
-        "static": 0.0946,
-        "dynamic": 0,
-        "total": 0.0946,
-        "events": 1
-      },
-      {
-        "a": "0xf48b82b01f1193210a48cc4c2f16746c186d85d4",
-        "static": 0.09384461269406494,
-        "dynamic": 0,
-        "total": 0.09384461269406494,
-        "events": 1
-      },
-      {
-        "a": "0x75ddbf068b04355115143bff0542ea195ea80cf3",
-        "static": 0.09352458765338517,
-        "dynamic": 0,
-        "total": 0.09352458765338517,
-        "events": 1
-      },
-      {
-        "a": "0x23557d25bcc3c8a344cc1162fe1665d2ae102abf",
-        "static": 0.09320885742663029,
-        "dynamic": 0,
-        "total": 0.09320885742663029,
-        "events": 1
-      },
-      {
-        "a": "0xee6ba0cc7271a98cc3b9b0aea382e16b5dd2a0d3",
-        "static": 0.0931428712436056,
-        "dynamic": 0,
-        "total": 0.0931428712436056,
-        "events": 1
-      },
-      {
-        "a": "0x6b86cc1c0f754444e202580d586b9aaabc97800c",
-        "static": 0.09273022350837071,
-        "dynamic": 0,
-        "total": 0.09273022350837071,
-        "events": 1
-      },
-      {
-        "a": "0xd3dec2f15a6cb16a56a4518b3e5d0e5569d2f364",
-        "static": 0.0913,
-        "dynamic": 0,
-        "total": 0.0913,
-        "events": 1
-      },
-      {
-        "a": "0x78d26913d8c2a17be22cc66d0c37c72049f14c03",
-        "static": 0.09018196580676445,
-        "dynamic": 0,
-        "total": 0.09018196580676445,
-        "events": 1
-      },
-      {
-        "a": "0x7da0ea0bf2d27126eacaa824dedab03016ddb6d5",
-        "static": 0.08990564180754264,
-        "dynamic": 0,
-        "total": 0.08990564180754264,
-        "events": 1
-      },
-      {
-        "a": "0x951f204c348d1e8979b7da511e24dfa559e377c8",
-        "static": 0.08982980719545959,
-        "dynamic": 0,
-        "total": 0.08982980719545959,
-        "events": 1
-      },
-      {
-        "a": "0x0a37780baee67829737ca0c40a4d3fea06cb1894",
-        "static": 0.08945884158589908,
-        "dynamic": 0,
-        "total": 0.08945884158589908,
-        "events": 1
-      },
-      {
-        "a": "0xefcc9b28e2b87fe0a8bbac57a5da73b5aa5c34eb",
-        "static": 0.08918625413745054,
-        "dynamic": 0,
-        "total": 0.08918625413745054,
-        "events": 1
-      },
-      {
-        "a": "0x5d4d595b72cc8e4fcd6e5627317868971aa4d688",
-        "static": 0.08861924291290979,
-        "dynamic": 0,
-        "total": 0.08861924291290979,
-        "events": 1
-      },
-      {
-        "a": "0x89a15b275259b1a3e1b5749358e94621fafe41d2",
-        "static": 0.08845822127971988,
-        "dynamic": 0,
-        "total": 0.08845822127971988,
-        "events": 1
-      },
-      {
-        "a": "0x54dabf1524f4a424b8fb5206c0bd00dc037db51d",
-        "static": 0.08827750668380292,
-        "dynamic": 0,
-        "total": 0.08827750668380292,
-        "events": 1
-      },
-      {
-        "a": "0x5892477743aaa19b31dd65bd3568501b38e441dc",
-        "static": 0.08819804029648397,
-        "dynamic": 0,
-        "total": 0.08819804029648397,
+        "total": 0.3515,
         "events": 1
       }
     ]
@@ -13482,12 +13482,12 @@
     ]
   },
   "powerParticipation": {
-    "checkedAt": "2026-12-13T19:32:57.248Z",
+    "checkedAt": "2026-12-14T09:03:44.573Z",
     "day": 78,
     "startTs": 1797177600,
     "startAt": "2026-12-13T16:00:00.000Z",
     "startBlock": 21551304,
-    "head": 21563646,
+    "head": 21612287,
     "yesterday": {
       "day": 77,
       "startAt": "2026-12-12T16:00:00.000Z",
@@ -13523,32 +13523,32 @@
     },
     "dai": {
       "kind": "DAI",
-      "events": 460,
-      "wallets": 434,
-      "amount": 73034.42705207359,
-      "power": 182586.06763018377,
+      "events": 2713,
+      "wallets": 2536,
+      "amount": 1093283.0107595846,
+      "power": 2733207.52689896,
       "firstTs": 1797177601,
-      "lastTs": 1797190112,
+      "lastTs": 1797238937,
       "firstAt": "2026-12-13T16:00:01.000Z",
-      "lastAt": "2026-12-13T19:28:32.000Z",
-      "durationSec": 12511,
-      "cap": 1000000,
-      "remaining": 926965.5729479265,
-      "used": 73034.42705207353,
+      "lastAt": "2026-12-14T09:02:17.000Z",
+      "durationSec": 61336,
+      "cap": 2000000,
+      "remaining": 906716.989240416,
+      "used": 1093283.0107595841,
       "soldOut": false,
-      "filledPct": 7.3034427052073525
+      "filledPct": 54.664150537979204
     },
     "lgns": {
       "kind": "LGNS",
-      "events": 0,
-      "wallets": 0,
-      "amount": 0,
-      "power": 0,
-      "firstTs": null,
-      "lastTs": null,
-      "firstAt": null,
-      "lastAt": null,
-      "durationSec": 0,
+      "events": 400,
+      "wallets": 400,
+      "amount": 200000,
+      "power": 400000,
+      "firstTs": 1797220740,
+      "lastTs": 1797220741,
+      "firstAt": "2026-12-14T03:59:00.000Z",
+      "lastAt": "2026-12-14T03:59:01.000Z",
+      "durationSec": 1,
       "capPower": 399999.99999999994,
       "remainingPower": 0,
       "usedPower": 399999.99999999994,
@@ -13562,11 +13562,11 @@
   },
   "tree": {
     "root": "0x159ec1f43d18ff1f275156a4a8b0e53503503c1b",
-    "total": 1201,
+    "total": 1261,
     "maxDepth": 1,
     "levels": {
       "0": 1,
-      "1": 1200
+      "1": 1260
     }
   },
   "watch": {
@@ -13576,10 +13576,10 @@
       "direct": 3,
       "depth": null,
       "parent": "0x7b2448c5ee4c08a9f4d5e6d8604bbde965ffeed9",
-      "claimStatic": 0,
+      "claimStatic": 0.003712842611295639,
       "claimDynamic": 0,
-      "claimTotal": 0,
-      "claimEvents": 0,
+      "claimTotal": 0.003712842611295639,
+      "claimEvents": 1,
       "officialLevel": {
         "address": "0x76601E8818f703E76B5EC7502b44a7Efe8fa02E3",
         "currentDay": 78,
@@ -13688,7 +13688,7 @@
         "boundAt": "2024-11-22T09:12:04.096Z",
         "bound": true,
         "direct": 15,
-        "team": 3920,
+        "team": 3921,
         "teamActivePower": "1705391.749777829468907191",
         "latest": {
           "day": 77,
@@ -14121,7 +14121,7 @@
         "boundAt": "2025-05-19T04:37:47.528Z",
         "bound": true,
         "direct": 16,
-        "team": 6086,
+        "team": 6087,
         "teamActivePower": "1130321.273386962894532130",
         "latest": {
           "day": 77,
