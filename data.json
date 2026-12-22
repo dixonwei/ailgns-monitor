@@ -2,17 +2,17 @@
   "mode": "chain",
   "site": {
     "name": "AiLGNS 链上观测站",
-    "generatedAt": "2026-12-21T23:47:45.036Z",
+    "generatedAt": "2026-12-22T02:04:51.868Z",
     "generator": "ailgns-monitor/collect-chain.mjs",
     "dataSource": "Anubis RPC + 原始链上日志",
     "thirdParty": false
   },
   "chain": {
-    "block": 22270029,
-    "blockTime": "2026-12-21T23:47:45.000Z",
+    "block": 22278249,
+    "blockTime": "2026-12-22T02:04:51.000Z",
     "gasPriceGwei": 12,
     "rpc": "https://rpc.anubispace.org",
-    "explorer": "https://browser.anubispace.org/block/22270029",
+    "explorer": "https://browser.anubispace.org/block/22278249",
     "chainId": 6714
   },
   "protocol": {
@@ -22,13 +22,13 @@
     "recordedPower": 465262316.41706115,
     "powerMultiplier": 2.5,
     "dailyPayRatio": 0.2795,
-    "priceDAI": 934.020436346915,
-    "poolPriceDAI": 931.1972857972016,
-    "poolAiLGNS": 44156.088381165566,
-    "poolDAI": 41118029.65196273,
+    "priceDAI": 934.4196688155024,
+    "poolPriceDAI": 931.5953075602563,
+    "poolAiLGNS": 44147.731298991734,
+    "poolDAI": 41127819.31757176,
     "reserveDAI": 134022812.11963937,
-    "totalSupply": 209997744.46015763,
-    "emissionVault": 161755220.66611198,
+    "totalSupply": 209997744.09702563,
+    "emissionVault": 161755029.2570464,
     "insuranceVault": 11555522.735724157,
     "queuedPower": 0,
     "depositedToday": 2000000,
@@ -37,13 +37,13 @@
     "buyFee": "2.5%",
     "sellFee": "3.00%",
     "queueToday": 2000000,
-    "released": 1272165.3,
-    "suppressed": 1975361.9829940828,
+    "released": 0,
+    "suppressed": 0,
     "powerDAI": 408639153.94538254,
     "powerRecordedDAI": 465262316.41706115
   },
   "flow": {
-    "scannedToBlock": 22270030,
+    "scannedToBlock": 22278249,
     "totalWei": "161983485389721262758472327",
     "txCount": 198321,
     "totalDai": 161983485.389721,
@@ -61,19 +61,19 @@
         "name": "AiLGNS/DAI 主池",
         "addr": "0x0a1Cce65d995C6C5100e6F5bA3c388Ef34CEcaf0",
         "note": "主池内的 DAI 储备",
-        "dai": 41118811.742501214
+        "dai": 41133554.51897517
       },
       {
         "name": "涡轮 Turbine",
         "addr": "0xE884A336550a4482Ca6A17A3F93aa30Ed4eD9BaD",
         "note": "激活排放收到的 DAI",
-        "dai": 619107.6454109204
+        "dai": 623150.629550566
       },
       {
         "name": "手续费归集",
         "addr": "0x7088e192b9b7f41A07bB3f79378e13454D8a80D5",
         "note": "卖出费里的 1%",
-        "dai": 937540.4016705814
+        "dai": 886439.0223030084
       },
       {
         "name": "算力账本",
@@ -15043,12 +15043,12 @@
     ]
   },
   "powerParticipation": {
-    "checkedAt": "2026-12-21T23:51:48.162Z",
+    "checkedAt": "2026-12-22T02:10:25.923Z",
     "day": 86,
     "startTs": 1797868800,
     "startAt": "2026-12-21T16:00:00.000Z",
     "startBlock": 22241974,
-    "head": 22270248,
+    "head": 22278552,
     "yesterday": {
       "day": 85,
       "startAt": "2026-12-20T16:00:00.000Z",
@@ -16086,5 +16086,7 @@
       }
     }
   },
-  "errors": []
+  "errors": [
+    "explorer rewards: HTTP 504"
+  ]
 }
